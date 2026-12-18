@@ -1,0 +1,1532 @@
+[
+  {
+    "channel": "and.TV.us2",
+    "id": "International",
+    "name": "International",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/US"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080p"
+  },
+  {
+    "channel": "9XJhakaas.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AajTakHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "AajTak.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AakashAath.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaBhajan.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaGujarati.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaKannada.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaPrime1.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaTamil.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaTelugu.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaTVHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "Aastha.uk",
+    "id": "UKEurope",
+    "name": "UK Europe",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "r/EUR"
+    ],
+    "timezones": [
+      "Europe/London"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaUSACanada.in",
+    "id": "USACanada",
+    "name": "USA Canada",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "r/NAM"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABNAndhraJyoti.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "ABPAnanda.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABPAsmita.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABPGanga.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABPMajha.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABPNews.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "ABPSanjha.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "pan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AKDCalcuttaNews.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AllTimeMovies.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AnmolCinema.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AsianetSuvarnaNews.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AssamTalks.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AyushTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DangalTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Dangal2.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Darshan24.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DarshanaTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mal"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDArunPrabha.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDAssam.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDBangla.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDBharati.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDBihar.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDChandana.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDChhattisgarh.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDGirnarHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDGoa.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDHaryana.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "pan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDHimachalPradesh.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDIndiaHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDIndia.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDJharkhand.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDKashir.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDKisanHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDKisan.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDMadhyaPradesh.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDMalayalam.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mal"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDManipur.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDMeghalaya.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDMizoram.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDNagaland.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDNationalHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDNational.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDNewsHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDNews.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDOdia.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ori"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDPunjabi.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "pan"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDRajasthan.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "raj"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDSahyadri.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDSaptagiri.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDSportsHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDSports.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDTamilHD.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "DDTamil.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDTripura.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDUrdu.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "urd"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDUttarPradesh.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDUttarakhand.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDYadagiri.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DY365.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "GoodNewsToday.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "IndiaToday.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "JonackTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "NEBharat24.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "News18AssamNorthEast.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "NewsLive.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "NKTV24x7.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "PearTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "PragNews.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "PrathamKhabar24x7.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "PratidinTime.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Ramdhenu.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Rang.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Rengoni.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Sony.KAL.us2",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/US"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Spondon.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "Zee.TV.HD.uk",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/UK"
+    ],
+    "timezones": [
+      "Europe/London"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  }
+]

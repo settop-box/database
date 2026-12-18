@@ -1,0 +1,812 @@
+[
+  {
+    "channel": "and.TV.us2",
+    "feed": "International",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "9XJhakaas.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AajTakHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AajTak.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AakashAath.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaBhajan.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaGujarati.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaKannada.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaPrime1.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaTamil.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaTelugu.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaTVHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Aastha.uk",
+    "feed": "UKEurope",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AasthaUSACanada.in",
+    "feed": "USACanada",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABNAndhraJyoti.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPAnanda.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPAsmita.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPGanga.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPMajha.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPNews.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "ABPSanjha.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AKDCalcuttaNews.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AllTimeMovies.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AnmolCinema.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AsianetSuvarnaNews.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AssamTalks.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "AyushTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DangalTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Dangal2.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Darshan24.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DarshanaTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDArunPrabha.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDAssam.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDBangla.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDBharati.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDBihar.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDChandana.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDChhattisgarh.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDGirnarHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDGoa.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDHaryana.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDHimachalPradesh.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDIndiaHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDIndia.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDJharkhand.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDKashir.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDKisanHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDKisan.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDMadhyaPradesh.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDMalayalam.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDManipur.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDMeghalaya.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDMizoram.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDNagaland.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDNationalHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDNational.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDNewsHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDNews.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDOdia.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDPunjabi.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDRajasthan.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDSahyadri.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDSaptagiri.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDSportsHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDSports.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDTamilHD.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDTamil.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDTripura.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDUrdu.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDUttarPradesh.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDUttarakhand.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DDYadagiri.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "DY365.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "GoodNewsToday.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "IndiaToday.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "JonackTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "NEBharat24.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "News18AssamNorthEast.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "NewsLive.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "NKTV24x7.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "PearTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "PragNews.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "PrathamKhabar24x7.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "PratidinTime.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Ramdhenu.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Rang.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Rengoni.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Sony.KAL.us2",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Spondon.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  },
+  {
+    "channel": "Zee.TV.HD.uk",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://imagekit.io"
+  }
+]
