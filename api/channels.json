@@ -1,23 +1,5 @@
 [
   {
-    "id": "and.TV.us2",
-    "name": "&TV HD International",
-    "alt_names": null,
-    "network": "Z",
-    "owners": [
-      "Zee Entertainment Enterprises Limited"
-    ],
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": "https://zee5.com"
-  },
-  {
     "id": "9XJhakaas.in",
     "name": "9X Jhakaas",
     "alt_names": null,
@@ -34,24 +16,6 @@
     "closed": null,
     "replaced_by": null,
     "website": null
-  },
-  {
-    "id": "AajTakHD.in",
-    "name": "Aaj Tak HD",
-    "alt_names": null,
-    "network": null,
-    "owners": [
-      "TV Today Network"
-    ],
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": "https://aajtak.in"
   },
   {
     "id": "AajTak.in",
@@ -72,7 +36,7 @@
     "website": "https://aajtak.in"
   },
   {
-    "id": "AakashAath.in",
+    "id": "AakaashAath.in",
     "name": "Aakaash Aath",
     "alt_names": null,
     "network": null,
@@ -198,8 +162,8 @@
     "website": null
   },
   {
-    "id": "AasthaTVHD.in",
-    "name": "Aastha TV HD",
+    "id": "AasthaTV.in",
+    "name": "Aastha TV",
     "alt_names": null,
     "network": null,
     "owners": [
@@ -216,14 +180,14 @@
     "website": null
   },
   {
-    "id": "Aastha.uk",
+    "id": "Aastha.gb",
     "name": "Aastha UK Europe",
     "alt_names": null,
     "network": null,
     "owners": [
       "Aastha Broadcasting Network"
     ],
-    "country": "UK",
+    "country": "GB",
     "categories": [
       "religious"
     ],
@@ -234,7 +198,7 @@
     "website": null
   },
   {
-    "id": "AasthaUSACanada.in",
+    "id": "Aastha.us",
     "name": "Aastha USA Canada",
     "alt_names": null,
     "network": null,
@@ -253,7 +217,7 @@
   },
   {
     "id": "ABNAndhraJyoti.in",
-    "name": "ABN Andhra Jyoti HD",
+    "name": "ABN Andhra Jyoti",
     "alt_names": null,
     "network": null,
     "owners": [
@@ -412,6 +376,24 @@
     "website": null
   },
   {
+    "id": "AndTV.us",
+    "name": "&TV HD International",
+    "alt_names": null,
+    "network": "Z",
+    "owners": [
+      "Zee Entertainment Enterprises Limited"
+    ],
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": "https://zee5.com"
+  },
+  {
     "id": "AnmolCinema.in",
     "name": "Anmol Cinema",
     "alt_names": null,
@@ -484,8 +466,8 @@
     "website": null
   },
   {
-    "id": "DangalTV.in",
-    "name": "Dangal TV",
+    "id": "Dangal2.in",
+    "name": "Dangal 2",
     "alt_names": null,
     "network": null,
     "owners": [
@@ -502,8 +484,8 @@
     "website": null
   },
   {
-    "id": "Dangal2.in",
-    "name": "Dangal 2",
+    "id": "DangalTV.in",
+    "name": "Dangal TV",
     "alt_names": null,
     "network": null,
     "owners": [
@@ -678,8 +660,8 @@
     "website": null
   },
   {
-    "id": "DDGirnarHD.in",
-    "name": "DD Girnar HD",
+    "id": "DDGirnar.in",
+    "name": "DD Girnar",
     "alt_names": null,
     "network": "Doordarshan",
     "owners": [
@@ -750,24 +732,6 @@
     "website": null
   },
   {
-    "id": "DDIndiaHD.in",
-    "name": "DD India HD",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "general"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
     "id": "DDIndia.in",
     "name": "DD India",
     "alt_names": null,
@@ -806,24 +770,6 @@
   {
     "id": "DDKashir.in",
     "name": "DD Kashir",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "general"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
-    "id": "DDKisanHD.in",
-    "name": "DD Kisan HD",
     "alt_names": null,
     "network": "Doordarshan",
     "owners": [
@@ -966,24 +912,6 @@
     "website": null
   },
   {
-    "id": "DDNationalHD.in",
-    "name": "DD National HD",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
     "id": "DDNational.in",
     "name": "DD National",
     "alt_names": null,
@@ -994,24 +922,6 @@
     "country": "IN",
     "categories": [
       "entertainment"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
-    "id": "DDNewsHD.in",
-    "name": "DD News HD",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "news"
     ],
     "is_nsfw": false,
     "launched": null,
@@ -1128,24 +1038,6 @@
     "website": null
   },
   {
-    "id": "DDSportsHD.in",
-    "name": "DD Sports HD",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
     "id": "DDSports.in",
     "name": "DD Sports",
     "alt_names": null,
@@ -1156,24 +1048,6 @@
     "country": "IN",
     "categories": [
       "sports"
-    ],
-    "is_nsfw": false,
-    "launched": null,
-    "closed": null,
-    "replaced_by": null,
-    "website": null
-  },
-  {
-    "id": "DDTamilHD.in",
-    "name": "DD Tamil HD",
-    "alt_names": null,
-    "network": "Doordarshan",
-    "owners": [
-      "Prasar Bharati"
-    ],
-    "country": "IN",
-    "categories": [
-      "general"
     ],
     "is_nsfw": false,
     "launched": null,
@@ -1552,7 +1426,7 @@
     "website": null
   },
   {
-    "id": "Sony.KAL.us2",
+    "id": "SonyKal.us",
     "name": "Sony Kal",
     "alt_names": null,
     "network": "Sony",
@@ -1586,14 +1460,14 @@
     "website": null
   },
   {
-    "id": "Zee.TV.HD.uk",
-    "name": "Zee TV HD UK",
+    "id": "ZeeTV.gb",
+    "name": "Zee TV",
     "alt_names": null,
     "network": "Z",
     "owners": [
       "Zee Entertainment Enterprises Limited"
     ],
-    "country": "UK",
+    "country": "GB",
     "categories": [
       "entertainment"
     ],
