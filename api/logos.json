@@ -1,14 +1,5 @@
 [
   {
-    "channel": "and.TV.us2",
-    "feed": "International",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/And_TV_HD.png"
-  },
-  {
     "channel": "9XJhakaas.in",
     "feed": "SD",
     "tags": null,
@@ -16,15 +7,6 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/9X_Jhakaas.png"
-  },
-  {
-    "channel": "AajTakHD.in",
-    "feed": "HD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png"
   },
   {
     "channel": "AajTak.in",
@@ -36,7 +18,16 @@
     "url": "https://ik.imagekit.io/settopboxfta/Aaj_Tak.png"
   },
   {
-    "channel": "AakashAath.in",
+    "channel": "AajTak.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/Aaj_Tak_HD.png"
+  },
+  {
+    "channel": "AakaashAath.in",
     "feed": "SD",
     "tags": null,
     "width": 512,
@@ -99,7 +90,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/Aastha_Telugu.png"
   },
   {
-    "channel": "AasthaTVHD.in",
+    "channel": "AasthaTV.in",
     "feed": "HD",
     "tags": null,
     "width": 512,
@@ -108,7 +99,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/Aastha_TV_HD.png"
   },
   {
-    "channel": "Aastha.uk",
+    "channel": "Aastha.gb",
     "feed": "UKEurope",
     "tags": null,
     "width": 512,
@@ -117,7 +108,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/Aastha_UK_Canada.png"
   },
   {
-    "channel": "AasthaUSACanada.in",
+    "channel": "Aastha.us",
     "feed": "USACanada",
     "tags": null,
     "width": 512,
@@ -207,6 +198,15 @@
     "url": "https://ik.imagekit.io/settopboxfta/ALL_Time_MOVIES.png"
   },
   {
+    "channel": "AndTV.us",
+    "feed": "International",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/And_TV_HD.png"
+  },
+  {
     "channel": "AnmolCinema.in",
     "feed": "SD",
     "tags": null,
@@ -243,15 +243,6 @@
     "url": "https://ik.imagekit.io/settopboxfta/Ayush_TV.png"
   },
   {
-    "channel": "DangalTV.in",
-    "feed": "SD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/Dangal_TV.png"
-  },
-  {
     "channel": "Dangal2.in",
     "feed": "SD",
     "tags": null,
@@ -259,6 +250,15 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/Dangal_2.png"
+  },
+  {
+    "channel": "DangalTV.in",
+    "feed": "SD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/Dangal_TV.png"
   },
   {
     "channel": "Darshan24.in",
@@ -342,7 +342,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Chhattisgarh.png"
   },
   {
-    "channel": "DDGirnarHD.in",
+    "channel": "DDGirnar.in",
     "feed": "HD",
     "tags": null,
     "width": 512,
@@ -378,15 +378,6 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Himachal_Pradesh.png"
   },
   {
-    "channel": "DDIndiaHD.in",
-    "feed": "HD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_India_HD.png"
-  },
-  {
     "channel": "DDIndia.in",
     "feed": "SD",
     "tags": null,
@@ -394,6 +385,15 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/DD_India.png"
+  },
+  {
+    "channel": "DDIndia.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/DD_India_HD.png"
   },
   {
     "channel": "DDJharkhand.in",
@@ -414,15 +414,6 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Kashir.png"
   },
   {
-    "channel": "DDKisanHD.in",
-    "feed": "HD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_Kisan_HD.png"
-  },
-  {
     "channel": "DDKisan.in",
     "feed": "SD",
     "tags": null,
@@ -430,6 +421,15 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/DD_Kisan.png"
+  },
+  {
+    "channel": "DDKisan.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/DD_Kisan_HD.png"
   },
   {
     "channel": "DDMadhyaPradesh.in",
@@ -486,15 +486,6 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Nagaland.png"
   },
   {
-    "channel": "DDNationalHD.in",
-    "feed": "HD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_National_HD.png"
-  },
-  {
     "channel": "DDNational.in",
     "feed": "SD",
     "tags": null,
@@ -504,13 +495,13 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_National.png"
   },
   {
-    "channel": "DDNewsHD.in",
+    "channel": "DDNational.in",
     "feed": "HD",
     "tags": null,
     "width": 512,
     "height": 512,
     "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_News_HD.png"
+    "url": "https://ik.imagekit.io/settopboxfta/DD_National_HD.png"
   },
   {
     "channel": "DDNews.in",
@@ -520,6 +511,15 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/DD_News.png"
+  },
+  {
+    "channel": "DDNews.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/DD_News_HD.png"
   },
   {
     "channel": "DDOdia.in",
@@ -567,15 +567,6 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Saptagiri.png"
   },
   {
-    "channel": "DDSportsHD.in",
-    "feed": "HD",
-    "tags": null,
-    "width": 512,
-    "height": 512,
-    "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_Sports_HD.png"
-  },
-  {
     "channel": "DDSports.in",
     "feed": "SD",
     "tags": null,
@@ -585,13 +576,13 @@
     "url": "https://ik.imagekit.io/settopboxfta/DD_Sports.png"
   },
   {
-    "channel": "DDTamilHD.in",
+    "channel": "DDSports.in",
     "feed": "HD",
     "tags": null,
     "width": 512,
     "height": 512,
     "format": "PNG",
-    "url": "https://ik.imagekit.io/settopboxfta/DD_Tamil_HD.png"
+    "url": "https://ik.imagekit.io/settopboxfta/DD_Sports_HD.png"
   },
   {
     "channel": "DDTamil.in",
@@ -601,6 +592,15 @@
     "height": 512,
     "format": "PNG",
     "url": "https://ik.imagekit.io/settopboxfta/DD_Tamil.png"
+  },
+  {
+    "channel": "DDTamil.in",
+    "feed": "HD",
+    "tags": null,
+    "width": 512,
+    "height": 512,
+    "format": "PNG",
+    "url": "https://ik.imagekit.io/settopboxfta/DD_Tamil_HD.png"
   },
   {
     "channel": "DDTripura.in",
@@ -783,7 +783,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/Rengoni.png"
   },
   {
-    "channel": "Sony.KAL.us2",
+    "channel": "SonyKal.us",
     "feed": "SD",
     "tags": null,
     "width": 512,
@@ -801,7 +801,7 @@
     "url": "https://ik.imagekit.io/settopboxfta/Spondon.png"
   },
   {
-    "channel": "Zee.TV.HD.uk",
+    "channel": "ZeeTV.gb",
     "feed": "HD",
     "tags": null,
     "width": 512,
