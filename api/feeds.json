@@ -1,22 +1,5 @@
 [
   {
-    "channel": "and.TV.us2",
-    "id": "International",
-    "name": "International",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/US"
-    ],
-    "timezones": [
-      "America/New_York"
-    ],
-    "languages": [
-      "hin"
-    ],
-    "format": "1080p"
-  },
-  {
     "channel": "9XJhakaas.in",
     "id": "SD",
     "name": "SD",
@@ -32,23 +15,6 @@
       "mar"
     ],
     "format": "576i"
-  },
-  {
-    "channel": "AajTakHD.in",
-    "id": "HD",
-    "name": "HD",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/IN"
-    ],
-    "timezones": [
-      "Asia/Kolkata"
-    ],
-    "languages": [
-      "hin"
-    ],
-    "format": "1080i"
   },
   {
     "channel": "AajTak.in",
@@ -68,7 +34,24 @@
     "format": "576i"
   },
   {
-    "channel": "AakashAath.in",
+    "channel": "AajTak.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
+    "channel": "AakaashAath.in",
     "id": "SD",
     "name": "SD",
     "alt_names": null,
@@ -187,11 +170,28 @@
     "format": "576i"
   },
   {
-    "channel": "AasthaTVHD.in",
+    "channel": "AasthaTV.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "AasthaTV.in",
     "id": "HD",
     "name": "HD",
     "alt_names": null,
-    "is_main": true,
+    "is_main": false,
     "broadcast_area": [
       "c/IN"
     ],
@@ -204,7 +204,7 @@
     "format": "1080i"
   },
   {
-    "channel": "Aastha.uk",
+    "channel": "Aastha.gb",
     "id": "UKEurope",
     "name": "UK Europe",
     "alt_names": null,
@@ -221,7 +221,7 @@
     "format": "576i"
   },
   {
-    "channel": "AasthaUSACanada.in",
+    "channel": "Aastha.us",
     "id": "USACanada",
     "name": "USA Canada",
     "alt_names": null,
@@ -391,6 +391,23 @@
     "format": "576i"
   },
   {
+    "channel": "AndTV.us",
+    "id": "International",
+    "name": "International",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/US"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080p"
+  },
+  {
     "channel": "AnmolCinema.in",
     "id": "SD",
     "name": "SD",
@@ -454,12 +471,12 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "tam"
+      "kan"
     ],
     "format": "576i"
   },
   {
-    "channel": "DangalTV.in",
+    "channel": "Dangal2.in",
     "id": "SD",
     "name": "SD",
     "alt_names": null,
@@ -476,7 +493,7 @@
     "format": "576i"
   },
   {
-    "channel": "Dangal2.in",
+    "channel": "DangalTV.in",
     "id": "SD",
     "name": "SD",
     "alt_names": null,
@@ -646,11 +663,28 @@
     "format": "576i"
   },
   {
-    "channel": "DDGirnarHD.in",
+    "channel": "DDGirnar.in",
+    "id": "SD",
+    "name": "SD",
+    "alt_names": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
+    "format": "576i"
+  },
+  {
+    "channel": "DDGirnar.in",
     "id": "HD",
     "name": "HD",
     "alt_names": null,
-    "is_main": true,
+    "is_main": false,
     "broadcast_area": [
       "c/IN"
     ],
@@ -675,7 +709,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "hin"
+      "kok"
     ],
     "format": "576i"
   },
@@ -692,7 +726,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "pan"
+      "hin"
     ],
     "format": "576i"
   },
@@ -714,23 +748,6 @@
     "format": "576i"
   },
   {
-    "channel": "DDIndiaHD.in",
-    "id": "HD",
-    "name": "HD",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/IN"
-    ],
-    "timezones": [
-      "Asia/Kolkata"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "format": "1080i"
-  },
-  {
     "channel": "DDIndia.in",
     "id": "SD",
     "name": "SD",
@@ -746,6 +763,23 @@
       "eng"
     ],
     "format": "576i"
+  },
+  {
+    "channel": "DDIndia.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "format": "1080i"
   },
   {
     "channel": "DDJharkhand.in",
@@ -782,23 +816,6 @@
     "format": "576i"
   },
   {
-    "channel": "DDKisanHD.in",
-    "id": "HD",
-    "name": "HD",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/IN"
-    ],
-    "timezones": [
-      "Asia/Kolkata"
-    ],
-    "languages": [
-      "hin"
-    ],
-    "format": "1080i"
-  },
-  {
     "channel": "DDKisan.in",
     "id": "SD",
     "name": "SD",
@@ -814,6 +831,23 @@
       "hin"
     ],
     "format": "576i"
+  },
+  {
+    "channel": "DDKisan.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
   },
   {
     "channel": "DDMadhyaPradesh.in",
@@ -862,7 +896,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "eng"
+      "mni"
     ],
     "format": "576i"
   },
@@ -879,7 +913,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "eng"
+      "kha"
     ],
     "format": "576i"
   },
@@ -896,7 +930,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "eng"
+      "lus"
     ],
     "format": "576i"
   },
@@ -918,23 +952,6 @@
     "format": "576i"
   },
   {
-    "channel": "DDNationalHD.in",
-    "id": "HD",
-    "name": "HD",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/IN"
-    ],
-    "timezones": [
-      "Asia/Kolkata"
-    ],
-    "languages": [
-      "hin"
-    ],
-    "format": "1080i"
-  },
-  {
     "channel": "DDNational.in",
     "id": "SD",
     "name": "SD",
@@ -952,11 +969,11 @@
     "format": "576i"
   },
   {
-    "channel": "DDNewsHD.in",
+    "channel": "DDNational.in",
     "id": "HD",
     "name": "HD",
     "alt_names": null,
-    "is_main": true,
+    "is_main": false,
     "broadcast_area": [
       "c/IN"
     ],
@@ -986,6 +1003,23 @@
     "format": "576i"
   },
   {
+    "channel": "DDNews.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
+    "format": "1080i"
+  },
+  {
     "channel": "DDOdia.in",
     "id": "SD",
     "name": "SD",
@@ -998,7 +1032,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "ori"
+      "ory"
     ],
     "format": "576i"
   },
@@ -1071,23 +1105,6 @@
     "format": "576i"
   },
   {
-    "channel": "DDSportsHD.in",
-    "id": "HD",
-    "name": "HD",
-    "alt_names": null,
-    "is_main": true,
-    "broadcast_area": [
-      "c/IN"
-    ],
-    "timezones": [
-      "Asia/Kolkata"
-    ],
-    "languages": [
-      "hin"
-    ],
-    "format": "1080i"
-  },
-  {
     "channel": "DDSports.in",
     "id": "SD",
     "name": "SD",
@@ -1105,11 +1122,11 @@
     "format": "576i"
   },
   {
-    "channel": "DDTamilHD.in",
+    "channel": "DDSports.in",
     "id": "HD",
     "name": "HD",
     "alt_names": null,
-    "is_main": true,
+    "is_main": false,
     "broadcast_area": [
       "c/IN"
     ],
@@ -1117,7 +1134,7 @@
       "Asia/Kolkata"
     ],
     "languages": [
-      "tam"
+      "hin"
     ],
     "format": "1080i"
   },
@@ -1137,6 +1154,23 @@
       "tam"
     ],
     "format": "576i"
+  },
+  {
+    "channel": "DDTamil.in",
+    "id": "HD",
+    "name": "HD",
+    "alt_names": null,
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
+    "format": "1080i"
   },
   {
     "channel": "DDTripura.in",
@@ -1479,7 +1513,7 @@
     "format": "576i"
   },
   {
-    "channel": "Sony.KAL.us2",
+    "channel": "SonyKal.us",
     "id": "SD",
     "name": "SD",
     "alt_names": null,
@@ -1513,13 +1547,13 @@
     "format": "576i"
   },
   {
-    "channel": "Zee.TV.HD.uk",
+    "channel": "ZeeTV.gb",
     "id": "HD",
     "name": "HD",
     "alt_names": null,
     "is_main": true,
     "broadcast_area": [
-      "c/UK"
+      "c/GB"
     ],
     "timezones": [
       "Europe/London"
