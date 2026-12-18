@@ -1,0 +1,137 @@
+[
+  {
+    "code": "IN-AP",
+    "name": "Andhra Pradesh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-AR",
+    "name": "Arunachal Pradesh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-AS",
+    "name": "Assam",
+    "country": "IN"
+  },
+  {
+    "code": "IN-BR",
+    "name": "Bihar",
+    "country": "IN"
+  },
+  {
+    "code": "IN-CT",
+    "name": "Chhattisgarh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-GA",
+    "name": "Goa",
+    "country": "IN"
+  },
+  {
+    "code": "IN-GJ",
+    "name": "Gujarat",
+    "country": "IN"
+  },
+  {
+    "code": "IN-HR",
+    "name": "Haryana",
+    "country": "IN"
+  },
+  {
+    "code": "IN-HP",
+    "name": "Himachal Pradesh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-JK",
+    "name": "Jammu and Kashmir",
+    "country": "IN"
+  },
+  {
+    "code": "IN-KA",
+    "name": "Karnataka",
+    "country": "IN"
+  },
+  {
+    "code": "IN-KL",
+    "name": "Kerala",
+    "country": "IN"
+  },
+  {
+    "code": "IN-MP",
+    "name": "Madhya Pradesh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-MH",
+    "name": "Maharashtra",
+    "country": "IN"
+  },
+  {
+    "code": "IN-MN",
+    "name": "Manipur",
+    "country": "IN"
+  },
+  {
+    "code": "IN-ML",
+    "name": "Meghalaya",
+    "country": "IN"
+  },
+  {
+    "code": "IN-MZ",
+    "name": "Mizoram",
+    "country": "IN"
+  },
+  {
+    "code": "IN-NL",
+    "name": "Nagaland",
+    "country": "IN"
+  },
+  {
+    "code": "IN-OR",
+    "name": "Odisha",
+    "country": "IN"
+  },
+  {
+    "code": "IN-PB",
+    "name": "Punjab",
+    "country": "IN"
+  },
+  {
+    "code": "IN-RJ",
+    "name": "Rajasthan",
+    "country": "IN"
+  },
+  {
+    "code": "IN-TN",
+    "name": "Tamil Nadu",
+    "country": "IN"
+  },
+  {
+    "code": "IN-TG",
+    "name": "Telangana",
+    "country": "IN"
+  },
+  {
+    "code": "IN-TR",
+    "name": "Tripura",
+    "country": "IN"
+  },
+  {
+    "code": "IN-UP",
+    "name": "Uttar Pradesh",
+    "country": "IN"
+  },
+  {
+    "code": "IN-UT",
+    "name": "Uttarakhand",
+    "country": "IN"
+  },
+  {
+    "code": "IN-WB",
+    "name": "West Bengal",
+    "country": "IN"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "code": "asm",
+    "name": "Assamese"
+  },
+  {
+    "code": "ben",
+    "name": "Bengali"
+  },
+  {
+    "code": "eng",
+    "name": "English"
+  },
+  {
+    "code": "guj",
+    "name": "Gujarati"
+  },
+  {
+    "code": "hin",
+    "name": "Hindi"
+  },
+  {
+    "code": "kan",
+    "name": "Kannada"
+  },
+  {
+    "code": "kha",
+    "name": "Khasi"
+  },
+  {
+    "code": "kok",
+    "name": "Konkani"
+  },
+  {
+    "code": "lus",
+    "name": "Mizo"
+  },
+  {
+    "code": "mal",
+    "name": "Malayalam"
+  },
+  {
+    "code": "mar",
+    "name": "Marathi"
+  },
+  {
+    "code": "mni",
+    "name": "Manipuri"
+  },
+  {
+    "code": "ory",
+    "name": "Odia"
+  },
+  {
+    "code": "pan",
+    "name": "Punjabi"
+  },
+  {
+    "code": "raj",
+    "name": "Rajasthani"
+  },
+  {
+    "code": "tam",
+    "name": "Tamil"
+  },
+  {
+    "code": "tel",
+    "name": "Telugu"
+  },
+  {
+    "code": "urd",
+    "name": "Urdu"
+  }
+]

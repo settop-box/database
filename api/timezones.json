@@ -1,0 +1,17 @@
+[
+  {
+    "id": "America/New_York",
+    "name": "Eastern Time",
+    "utc_offset": "-05:00"
+  },
+  {
+    "id": "Asia/Kolkata",
+    "name": "India Standard Time",
+    "utc_offset": "+05:30"
+  },
+  {
+    "id": "Europe/London",
+    "name": "Greenwich Mean Time",
+    "utc_offset": "+00:00"
+  }
+]

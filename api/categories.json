@@ -1,0 +1,34 @@
+[
+  {
+    "id": "entertainment",
+    "name": "Entertainment"
+  },
+  {
+    "id": "general",
+    "name": "General"
+  },
+  {
+    "id": "lifestyle",
+    "name": "Lifestyle"
+  },
+  {
+    "id": "movies",
+    "name": "Movies"
+  },
+  {
+    "id": "music",
+    "name": "Music"
+  },
+  {
+    "id": "news",
+    "name": "News"
+  },
+  {
+    "id": "religious",
+    "name": "Religious"
+  },
+  {
+    "id": "sports",
+    "name": "Sports"
+  }
+]
