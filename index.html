@@ -212,5 +212,30 @@
           .map(([code, name]) => `<option value="${code}">${name}</option>`)
           .join('');
 
-        app.innerHTML = `
+                app.innerHTML = `
+          <div class="flex flex-col sm:flex-row gap-3 mb-6">
+            <input id="search-input" type="text" placeholder="Search ${channels.length} FTA channels (e.g. DD Chandana, Aaj Tak, News)..."
+              class="flex-grow px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-blue-500 shadow-sm" />
+            <select id="lang-filter" class="px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-blue-500 shadow-sm">
+              <option value="">All Languages</option>
+              ${langOptions}
+            </select>
+          </div>
+          <div id="list-container" class="space-y-2.5"></div>
+        `;
+
+        renderList();
+        document.getElementById('search-input').addEventListener('input', renderList);
+        document.getElementById('lang-filter').addEventListener('change', renderList);
+
+      } catch (err) {
+        app.innerHTML = `<div class="bg-red-50 text-red-700 p-4 rounded border border-red-200">Error loading data: ${err.message}</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
+
         
