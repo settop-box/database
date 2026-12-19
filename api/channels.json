@@ -1,5 +1,45 @@
 [
   {
+    "id": "id",
+    "name": "name",
+    "alt_names": [
+      "network"
+    ],
+    "network": "owners",
+    "owners": [
+      "country"
+    ],
+    "country": "categories",
+    "categories": [
+      "is_nsfw"
+    ],
+    "is_nsfw": false,
+    "launched": "closed",
+    "closed": "replaced_by",
+    "replaced_by": "website",
+    "website": null
+  },
+  {
+    "id": "AndTV.us",
+    "name": "&TV",
+    "alt_names": [
+      "Zee Entertainment Enterprises"
+    ],
+    "network": "Zee Entertainment Enterprises Ltd.",
+    "owners": [
+      "US"
+    ],
+    "country": "entertainment",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": "https://www.zee5.com/tv-shows/details/and-tv/0-9-zeetv",
+    "website": null
+  },
+  {
     "id": "9XJhakaas.in",
     "name": "9X Jhakaas",
     "alt_names": null,
