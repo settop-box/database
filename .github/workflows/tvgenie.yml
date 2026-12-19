@@ -1,4 +1,4 @@
-name: Update TVGenie EPG
+name: Update India TVGenie EPG
 
 on:
   schedule:
@@ -22,4 +22,4 @@ jobs:
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add india/tvgenie.xml india/tvgenie.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update TVGenie EPG" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update India TVGenie EPG" && git push)
