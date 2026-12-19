@@ -1,4 +1,4 @@
-name: Update India INTV Schedule EPG
+name: Update India TVIN EPG
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  build-intv:
+  build-india-tvin:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,9 +17,10 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests beautifulsoup4
-      - run: python intv.py
+      - run: python india_tvin.py
       - run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add india/intv.xml india/intv.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update India INTV EPG" && git push)
+          git add india/tvin.xml india/tvin.xml.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update India TVIN EPG" && git push)
+          
