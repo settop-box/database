@@ -1,0 +1,1079 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="TVGenieEPG">
+  <channel id="RishteyCineplex.in">
+    <display-name>Rishtey Cineplex</display-name>
+    <icon src="https://b-cdn.net" />
+  </channel>
+  <channel id="SonyMax.in">
+    <display-name>Sony Max</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="SonyMax2.in">
+    <display-name>Sony Max 2</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeCinema.in">
+    <display-name>Zee Cinema</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeBollywood.in">
+    <display-name>Zee Bollywood</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeAnmolCinema.in">
+    <display-name>Zee Anmol Cinema</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarGold.in">
+    <display-name>Star Gold</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarGold2.in">
+    <display-name>Star Gold 2</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="StarPlus.in">
+    <display-name>Star Plus</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="ZeeTV.in">
+    <display-name>Zee TV</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Colors.in">
+    <display-name>Colors TV</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="SonySAB.in">
+    <display-name>Sony SAB</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="MTVHD.in">
+    <display-name>MTV HD</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="CartoonNetwork.in">
+    <display-name>Cartoon Network</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Pogo.in">
+    <display-name>Pogo</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <channel id="Hungama.in">
+    <display-name>Hungama</display-name>
+    <icon src="https://imagekit.io" />
+  </channel>
+  <programme start="20261219000000 +0530" stop="20261219002000 +0530" channel="RishteyCineplex.in">
+    <title>Don</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219002000 +0530" stop="20261219022200 +0530" channel="RishteyCineplex.in">
+    <title>Khatarnak Policewala</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219022200 +0530" stop="20261219044100 +0530" channel="RishteyCineplex.in">
+    <title>Target Killing</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219044100 +0530" stop="20261219070800 +0530" channel="RishteyCineplex.in">
+    <title>Arjun Reddy</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219070800 +0530" stop="20261219101000 +0530" channel="RishteyCineplex.in">
+    <title>Time Machine</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219101000 +0530" stop="20261219123800 +0530" channel="RishteyCineplex.in">
+    <title>DNA</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219123800 +0530" stop="20261219151000 +0530" channel="RishteyCineplex.in">
+    <title>Fidaa</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219151000 +0530" stop="20261219185000 +0530" channel="RishteyCineplex.in">
+    <title>The Return of Abhimanyu</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219185000 +0530" stop="20261219215100 +0530" channel="RishteyCineplex.in">
+    <title>Vivegam</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219215100 +0530" stop="20261220000000 +0530" channel="RishteyCineplex.in">
+    <title>Jaguar</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219001800 +0530" stop="20261219020600 +0530" channel="RishteyCineplex.in">
+    <title>Meter</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219020600 +0530" stop="20261219034900 +0530" channel="RishteyCineplex.in">
+    <title>Qaidi No 420</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219034900 +0530" stop="20261219060000 +0530" channel="RishteyCineplex.in">
+    <title>Paataragitthi</title>
+    <icon src="https://b-cdn.net" />
+  </programme>
+  <programme start="20261219014300 +0530" stop="20261219034900 +0530" channel="SonyMax.in">
+    <title>Khel Khel Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219034900 +0530" stop="20261219040000 +0530" channel="SonyMax.in">
+    <title>Extraaa Storiez</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219040800 +0530" channel="SonyMax.in">
+    <title>Extraaa Storiez</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040800 +0530" stop="20261219064000 +0530" channel="SonyMax.in">
+    <title>Tu Jhoothi Main Makkaar</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219064000 +0530" stop="20261219093700 +0530" channel="SonyMax.in">
+    <title>Bade Miyan Chote Miyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093700 +0530" stop="20261219132300 +0530" channel="SonyMax.in">
+    <title>Adipurush</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219132300 +0530" stop="20261219165100 +0530" channel="SonyMax.in">
+    <title>Kantara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219165100 +0530" stop="20261219194800 +0530" channel="SonyMax.in">
+    <title>Rama Banam</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219194800 +0530" stop="20261219232800 +0530" channel="SonyMax.in">
+    <title>Baahubali 2: The Conclusion</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219232800 +0530" stop="20261220020900 +0530" channel="SonyMax.in">
+    <title>Article 370</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219001500 +0530" stop="20261219015500 +0530" channel="ZeeCinema.in">
+    <title>Mili</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219015500 +0530" stop="20261219035600 +0530" channel="ZeeCinema.in">
+    <title>Rough</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219035600 +0530" stop="20261219063000 +0530" channel="ZeeCinema.in">
+    <title>Jersey</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219063000 +0530" stop="20261219070000 +0530" channel="ZeeCinema.in">
+    <title>The Faith Show</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219085900 +0530" channel="ZeeCinema.in">
+    <title>Velaiilla Pattadhari</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219085900 +0530" stop="20261219112800 +0530" channel="ZeeCinema.in">
+    <title>Chandu Champion</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219112800 +0530" stop="20261219140500 +0530" channel="ZeeCinema.in">
+    <title>Extra Ordinary Man</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219140500 +0530" stop="20261219170600 +0530" channel="ZeeCinema.in">
+    <title>Baaghi 4</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170600 +0530" stop="20261219195500 +0530" channel="ZeeCinema.in">
+    <title>Saamy 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219195500 +0530" stop="20261219222300 +0530" channel="ZeeCinema.in">
+    <title>Bharat Bhhagya Viddhaata</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219222300 +0530" stop="20261220010500 +0530" channel="ZeeCinema.in">
+    <title>Pralay the Destroyer</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219011700 +0530" stop="20261219030900 +0530" channel="ZeeBollywood.in">
+    <title>Sahebzaade</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219030900 +0530" stop="20261219054000 +0530" channel="ZeeBollywood.in">
+    <title>Armaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219054000 +0530" stop="20261219072500 +0530" channel="ZeeBollywood.in">
+    <title>Sankat City</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219072500 +0530" stop="20261219100800 +0530" channel="ZeeBollywood.in">
+    <title>Kundan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219100800 +0530" stop="20261219133600 +0530" channel="ZeeBollywood.in">
+    <title>Baazigar</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133600 +0530" stop="20261219170600 +0530" channel="ZeeBollywood.in">
+    <title>Aarzoo</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170600 +0530" stop="20261219195800 +0530" channel="ZeeBollywood.in">
+    <title>Chor Machaaye Shor</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219195800 +0530" stop="20261219232300 +0530" channel="ZeeBollywood.in">
+    <title>Mela</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219232300 +0530" stop="20261220011500 +0530" channel="ZeeBollywood.in">
+    <title>Gangster</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219005200 +0530" stop="20261219010000 +0530" channel="ZeeAnmolCinema.in">
+    <title>Fillers</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219020000 +0530" stop="20261219042300 +0530" channel="ZeeAnmolCinema.in">
+    <title>Mera Dost Ghatothkach</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219042300 +0530" stop="20261219050000 +0530" channel="ZeeAnmolCinema.in">
+    <title>Krishna Sudama</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070300 +0530" stop="20261219100900 +0530" channel="ZeeAnmolCinema.in">
+    <title>Khiladi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219100900 +0530" stop="20261219125100 +0530" channel="ZeeAnmolCinema.in">
+    <title>Mr. &amp; Mrs. Khiladi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219125100 +0530" stop="20261219164800 +0530" channel="ZeeAnmolCinema.in">
+    <title>Krrish</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219164800 +0530" stop="20261219193000 +0530" channel="ZeeAnmolCinema.in">
+    <title>Khiladi 786</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219223100 +0530" channel="ZeeAnmolCinema.in">
+    <title>Jaal: The Trap</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219223100 +0530" stop="20261220004800 +0530" channel="ZeeAnmolCinema.in">
+    <title>Khuda Kasam</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219000200 +0530" stop="20261219021100 +0530" channel="StarGold.in">
+    <title>Power Unlimited 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219021100 +0530" stop="20261219042100 +0530" channel="StarGold.in">
+    <title>Fortuner</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219042100 +0530" stop="20261219075100 +0530" channel="StarGold.in">
+    <title>Swades</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219075100 +0530" stop="20261219101600 +0530" channel="StarGold.in">
+    <title>Jai Maa Vaishno Devi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219101600 +0530" stop="20261219132800 +0530" channel="StarGold.in">
+    <title>Kis Kisko Pyaar Karoon 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219132800 +0530" stop="20261219170400 +0530" channel="StarGold.in">
+    <title>Chhaava</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170400 +0530" stop="20261219195000 +0530" channel="StarGold.in">
+    <title>Kick</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219195000 +0530" stop="20261219233900 +0530" channel="StarGold.in">
+    <title>Sultan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219233900 +0530" stop="20261220023000 +0530" channel="StarGold.in">
+    <title>Drishyam</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219001100 +0530" stop="20261219021900 +0530" channel="StarGold2.in">
+    <title>Prisoner No. 150</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219021900 +0530" stop="20261219042100 +0530" channel="StarGold2.in">
+    <title>Kesari Chapter 2</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219044900 +0530" stop="20261219062000 +0530" channel="StarGold2.in">
+    <title>24 Ghante In Chennai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219062000 +0530" stop="20261219083600 +0530" channel="StarGold2.in">
+    <title>Titli</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219083600 +0530" stop="20261219113400 +0530" channel="StarGold2.in">
+    <title>Shershaah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219113400 +0530" stop="20261219144200 +0530" channel="StarGold2.in">
+    <title>Avengers Assemble</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219144200 +0530" stop="20261219174200 +0530" channel="StarGold2.in">
+    <title>Avengers: Age of Ultron -- An IMAX 3D Experience</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219174200 +0530" stop="20261219205000 +0530" channel="StarGold2.in">
+    <title>A.B.C.D</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219205000 +0530" stop="20261219235600 +0530" channel="StarGold2.in">
+    <title>Hungama</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219235600 +0530" stop="20261220014700 +0530" channel="StarGold2.in">
+    <title>Mardaani</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219000000 +0530" stop="20261219003000 +0530" channel="StarPlus.in">
+    <title>Sayoneee; Hindi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219003000 +0530" stop="20261219010000 +0530" channel="StarPlus.in">
+    <title>Yeh Fitoor Tera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219010000 +0530" stop="20261219030000 +0530" channel="StarPlus.in">
+    <title>Ek Hazaaron Mein Meri Behna Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219030000 +0530" stop="20261219032000 +0530" channel="StarPlus.in">
+    <title>Oh Humnava Tum Dena Saath Mera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219032000 +0530" stop="20261219034000 +0530" channel="StarPlus.in">
+    <title>Yeh Fitoor Tera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219034000 +0530" stop="20261219040000 +0530" channel="StarPlus.in">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219043000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219043000 +0530" stop="20261219050000 +0530" channel="StarPlus.in">
+    <title>Kahani Anupamaa Ki</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219050000 +0530" stop="20261219053000 +0530" channel="StarPlus.in">
+    <title>Sayoneee; Hindi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219053000 +0530" stop="20261219060000 +0530" channel="StarPlus.in">
+    <title>Dil Ki Bewafaiyaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219060000 +0530" stop="20261219063000 +0530" channel="StarPlus.in">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219063000 +0530" stop="20261219070000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219073000 +0530" channel="StarPlus.in">
+    <title>Kahani Anupamaa Ki</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219073000 +0530" stop="20261219083000 +0530" channel="StarPlus.in">
+    <title>India Ke Top 1%</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219083000 +0530" stop="20261219090000 +0530" channel="StarPlus.in">
+    <title>Yeh Fitoor Tera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219090000 +0530" stop="20261219093000 +0530" channel="StarPlus.in">
+    <title>Kahani Anupamaa Ki</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093000 +0530" stop="20261219100000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219100000 +0530" stop="20261219103000 +0530" channel="StarPlus.in">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219103000 +0530" stop="20261219110000 +0530" channel="StarPlus.in">
+    <title>Sayoneee; Hindi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219110000 +0530" stop="20261219113000 +0530" channel="StarPlus.in">
+    <title>Oh Humnava Tum Dena Saath Mera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219113000 +0530" stop="20261219120000 +0530" channel="StarPlus.in">
+    <title>Dil Ki Bewafaiyaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219120000 +0530" stop="20261219123000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219123000 +0530" stop="20261219133000 +0530" channel="StarPlus.in">
+    <title>Yeh Fitoor Tera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133000 +0530" stop="20261219150000 +0530" channel="StarPlus.in">
+    <title>Imlie</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219150000 +0530" stop="20261219173000 +0530" channel="StarPlus.in">
+    <title>Ek Hazaron Main Meri Behna Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219173000 +0530" stop="20261219180000 +0530" channel="StarPlus.in">
+    <title>Sayoneee; Hindi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219180000 +0530" stop="20261219183000 +0530" channel="StarPlus.in">
+    <title>Dil Ki Bewafaiyaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219183000 +0530" stop="20261219190000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219190000 +0530" stop="20261219193000 +0530" channel="StarPlus.in">
+    <title>Udne Ki Aasha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219200000 +0530" channel="StarPlus.in">
+    <title>Sayoneee; Hindi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219200000 +0530" stop="20261219203000 +0530" channel="StarPlus.in">
+    <title>Oh Humnava Tum Dena Saath Mera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219203000 +0530" stop="20261219210000 +0530" channel="StarPlus.in">
+    <title>Yeh Fitoor Tera</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219210000 +0530" stop="20261219213000 +0530" channel="StarPlus.in">
+    <title>Dil Ki Bewafaiyaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219213000 +0530" stop="20261219220000 +0530" channel="StarPlus.in">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219220000 +0530" stop="20261219223000 +0530" channel="StarPlus.in">
+    <title>Kahani Anupamaa Ki</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219223000 +0530" stop="20261219230000 +0530" channel="StarPlus.in">
+    <title>Apsara</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219230000 +0530" stop="20261219233000 +0530" channel="StarPlus.in">
+    <title>Kyunki Rishton Ke Bhi Roop Badalte Hain</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219233000 +0530" stop="20261220000000 +0530" channel="StarPlus.in">
+    <title>Dil Ki Bewafaiyaan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219002100 +0530" stop="20261219004300 +0530" channel="ZeeTV.in">
+    <title>Ganga Mai Ki Betiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219004300 +0530" stop="20261219010500 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219010500 +0530" stop="20261219013000 +0530" channel="ZeeTV.in">
+    <title>Humari Radha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219013000 +0530" stop="20261219015500 +0530" channel="ZeeTV.in">
+    <title>Ganga Mai Ki Betiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219015500 +0530" stop="20261219022000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219022000 +0530" stop="20261219024500 +0530" channel="ZeeTV.in">
+    <title>Shubh Shagun Shehnaiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219024500 +0530" stop="20261219031000 +0530" channel="ZeeTV.in">
+    <title>Tu Hi Re Dil Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219031000 +0530" stop="20261219033400 +0530" channel="ZeeTV.in">
+    <title>Ganga Mai Ki Betiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219033400 +0530" stop="20261219040000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219050000 +0530" channel="ZeeTV.in">
+    <title>Baba Ramdev</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219050000 +0530" stop="20261219053000 +0530" channel="ZeeTV.in">
+    <title>Bhakti Suman</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219053000 +0530" stop="20261219060000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219063000 +0530" stop="20261219070000 +0530" channel="ZeeTV.in">
+    <title>Calvary Swar</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219073000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219073000 +0530" stop="20261219080000 +0530" channel="ZeeTV.in">
+    <title>Tumm Se Tumm Tak</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219080000 +0530" stop="20261219083000 +0530" channel="ZeeTV.in">
+    <title>Tu Hi Re Dil Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219083000 +0530" stop="20261219093000 +0530" channel="ZeeTV.in">
+    <title>Lakshmi Nivas</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093000 +0530" stop="20261219100000 +0530" channel="ZeeTV.in">
+    <title>Dilo Ki Ram Leela</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219100000 +0530" stop="20261219103000 +0530" channel="ZeeTV.in">
+    <title>Shubh Shagun Shehnaiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219103000 +0530" stop="20261219110000 +0530" channel="ZeeTV.in">
+    <title>Ganga Mai Ki Betiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219110000 +0530" stop="20261219113000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219113000 +0530" stop="20261219120000 +0530" channel="ZeeTV.in">
+    <title>Dilo Ki Ram Leela</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219120000 +0530" stop="20261219130000 +0530" channel="ZeeTV.in">
+    <title>Lakshmi Nivas</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219130000 +0530" stop="20261219133000 +0530" channel="ZeeTV.in">
+    <title>Tu Hi Re Dil Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133000 +0530" stop="20261219140000 +0530" channel="ZeeTV.in">
+    <title>Tumm Se Tumm Tak</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219140000 +0530" stop="20261219143000 +0530" channel="ZeeTV.in">
+    <title>Shubh Shagun Shehnaiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219143000 +0530" stop="20261219150000 +0530" channel="ZeeTV.in">
+    <title>Vasudha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219150000 +0530" stop="20261219153000 +0530" channel="ZeeTV.in">
+    <title>Dilo Ki Ram Leela</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219153000 +0530" stop="20261219170000 +0530" channel="ZeeTV.in">
+    <title>Sa Re Ga Ma Pa 2026</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170000 +0530" stop="20261219173000 +0530" channel="ZeeTV.in">
+    <title>Tu Hi Re Dil Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219173000 +0530" stop="20261219180000 +0530" channel="ZeeTV.in">
+    <title>Tumm Se Tumm Tak</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219180000 +0530" stop="20261219183000 +0530" channel="ZeeTV.in">
+    <title>Shubh Shagun Shehnaiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219183000 +0530" stop="20261219190000 +0530" channel="ZeeTV.in">
+    <title>Humari Radha</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219190000 +0530" stop="20261219193000 +0530" channel="ZeeTV.in">
+    <title>Tu Hi Re Dil Mein</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219203000 +0530" channel="ZeeTV.in">
+    <title>Lakshmi Nivas</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219203000 +0530" stop="20261219210000 +0530" channel="ZeeTV.in">
+    <title>Tumm Se Tumm Tak</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219210000 +0530" stop="20261219213000 +0530" channel="ZeeTV.in">
+    <title>Ganga Mai Ki Betiyan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219213000 +0530" stop="20261219230000 +0530" channel="ZeeTV.in">
+    <title>Sa Re Ga Ma Pa 2026</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219230000 +0530" stop="20261220002900 +0530" channel="ZeeTV.in">
+    <title>Sa Re Ga Ma Pa 2026</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219002300 +0530" stop="20261219013800 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219013800 +0530" stop="20261219025000 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219025000 +0530" stop="20261219040000 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219051300 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219051300 +0530" stop="20261219060000 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219060000 +0530" stop="20261219063000 +0530" channel="Colors.in">
+    <title>Tuu Juliet Jatt Di</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219063000 +0530" stop="20261219081500 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219081500 +0530" stop="20261219103000 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219103000 +0530" stop="20261219120000 +0530" channel="Colors.in">
+    <title>Dhamaal With Pati Patni Aur Panga - Jodiyon Ka Reality Check</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219120000 +0530" stop="20261219133000 +0530" channel="Colors.in">
+    <title>Dhamaal With Pati Patni Aur Panga - Jodiyon Ka Reality Check</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133000 +0530" stop="20261219173000 +0530" channel="Colors.in">
+    <title>Balika Vadhu - Kacchi Umar Ke Pakke Rishte</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219173000 +0530" stop="20261219183000 +0530" channel="Colors.in">
+    <title>Balika Vadhu - Kacchi Umar Ke Pakke Rishte</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219183000 +0530" stop="20261219190000 +0530" channel="Colors.in">
+    <title>Tuu Juliet Jatt Di</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219190000 +0530" stop="20261219193000 +0530" channel="Colors.in">
+    <title>Tuu Juliet Jatt Di</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219200000 +0530" channel="Colors.in">
+    <title>Mannat Harr Khushi Paane Ki</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219200000 +0530" stop="20261219210000 +0530" channel="Colors.in">
+    <title>Dhai Chaal</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219210000 +0530" stop="20261219223000 +0530" channel="Colors.in">
+    <title>Dhamaal With Pati Patni Aur Panga - Jodiyon Ka Reality Check</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219223000 +0530" stop="20261220013000 +0530" channel="Colors.in">
+    <title>Bigg Boss</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219000000 +0530" stop="20261219003000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219003000 +0530" stop="20261219010000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219010000 +0530" stop="20261219013000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219013000 +0530" stop="20261219020000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219020000 +0530" stop="20261219023000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219023000 +0530" stop="20261219030000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219030000 +0530" stop="20261219033000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219033000 +0530" stop="20261219040000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219043000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219043000 +0530" stop="20261219050000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219050000 +0530" stop="20261219053000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219053000 +0530" stop="20261219060000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219060000 +0530" stop="20261219063000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219063000 +0530" stop="20261219070000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219073000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219073000 +0530" stop="20261219080000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219080000 +0530" stop="20261219083000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219083000 +0530" stop="20261219090000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219090000 +0530" stop="20261219093000 +0530" channel="SonySAB.in">
+    <title>Lo Chudail Chali Sasural</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093000 +0530" stop="20261219100000 +0530" channel="SonySAB.in">
+    <title>Hastinapur Ke Veer</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219100000 +0530" stop="20261219103000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219103000 +0530" stop="20261219110000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219110000 +0530" stop="20261219113000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219113000 +0530" stop="20261219120000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219120000 +0530" stop="20261219123000 +0530" channel="SonySAB.in">
+    <title>Hastinapur Ke Veer</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219123000 +0530" stop="20261219130000 +0530" channel="SonySAB.in">
+    <title>Lo Chudail Chali Sasural</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219130000 +0530" stop="20261219133000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133000 +0530" stop="20261219140000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219140000 +0530" stop="20261219143000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219143000 +0530" stop="20261219150000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219150000 +0530" stop="20261219153000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219153000 +0530" stop="20261219160000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219160000 +0530" stop="20261219163000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219163000 +0530" stop="20261219170000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219170000 +0530" stop="20261219173000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219173000 +0530" stop="20261219180000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219180000 +0530" stop="20261219183000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219183000 +0530" stop="20261219190000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219190000 +0530" stop="20261219193000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219200000 +0530" channel="SonySAB.in">
+    <title>Kyunki Papa Kehte Hain</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219200000 +0530" stop="20261219203000 +0530" channel="SonySAB.in">
+    <title>Lo Chudail Chali Sasural</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219203000 +0530" stop="20261219210000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219210000 +0530" stop="20261219213000 +0530" channel="SonySAB.in">
+    <title>Hastinapur Ke Veer</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219213000 +0530" stop="20261219220000 +0530" channel="SonySAB.in">
+    <title>Pushpa Impossible</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219220000 +0530" stop="20261219223000 +0530" channel="SonySAB.in">
+    <title>Lo Chudail Chali Sasural</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219223000 +0530" stop="20261219230000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219230000 +0530" stop="20261219233000 +0530" channel="SonySAB.in">
+    <title>Taarak Mehta Ka Ooltah Chashmah</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219233000 +0530" stop="20261220000000 +0530" channel="SonySAB.in">
+    <title>Hastinapur Ke Veer</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219003000 +0530" stop="20261219020000 +0530" channel="CartoonNetwork.in">
+    <title>We Bare Bears</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219020000 +0530" stop="20261219030000 +0530" channel="CartoonNetwork.in">
+    <title>Mechamato</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219030000 +0530" stop="20261219040000 +0530" channel="CartoonNetwork.in">
+    <title>Mechamato</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219040000 +0530" stop="20261219060000 +0530" channel="CartoonNetwork.in">
+    <title>Mechamato</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219060000 +0530" stop="20261219070000 +0530" channel="CartoonNetwork.in">
+    <title>We Bare Bears</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219073000 +0530" channel="CartoonNetwork.in">
+    <title>Looney Tunes Cartoons</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219073000 +0530" stop="20261219080000 +0530" channel="CartoonNetwork.in">
+    <title>Looney Tunes Cartoons</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219080000 +0530" stop="20261219083000 +0530" channel="CartoonNetwork.in">
+    <title>Looney Tunes Cartoons</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219083000 +0530" stop="20261219090000 +0530" channel="CartoonNetwork.in">
+    <title>Looney Tunes Cartoons</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219090000 +0530" stop="20261219093000 +0530" channel="CartoonNetwork.in">
+    <title>Looney Tunes Cartoons</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219093000 +0530" stop="20261219110000 +0530" channel="CartoonNetwork.in">
+    <title>Lamput</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219110000 +0530" stop="20261219113000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219113000 +0530" stop="20261219133000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219133000 +0530" stop="20261219140000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219140000 +0530" stop="20261219153000 +0530" channel="CartoonNetwork.in">
+    <title>Begins; Ben 10</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219153000 +0530" stop="20261219160000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219160000 +0530" stop="20261219163000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219163000 +0530" stop="20261219173000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219173000 +0530" stop="20261219180000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219180000 +0530" stop="20261219183000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219183000 +0530" stop="20261219193000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219193000 +0530" stop="20261219200000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219200000 +0530" stop="20261219203000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219203000 +0530" stop="20261219213000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219213000 +0530" stop="20261219220000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219220000 +0530" stop="20261219223000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219223000 +0530" stop="20261219230000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219230000 +0530" stop="20261219233000 +0530" channel="CartoonNetwork.in">
+    <title>Teen Titans GO!</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219233000 +0530" stop="20261220003000 +0530" channel="CartoonNetwork.in">
+    <title>We Bare Bears</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219010000 +0530" stop="20261219050000 +0530" channel="Hungama.in">
+    <title>Atashin&#x27;chi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219050000 +0530" stop="20261219060000 +0530" channel="Hungama.in">
+    <title>Atashin&#x27;chi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219060000 +0530" stop="20261219070000 +0530" channel="Hungama.in">
+    <title>Atashin&#x27;chi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219070000 +0530" stop="20261219080000 +0530" channel="Hungama.in">
+    <title>Selfie With Bajrangi</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219080000 +0530" stop="20261219120000 +0530" channel="Hungama.in">
+    <title>Shin Chan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219120000 +0530" stop="20261219160000 +0530" channel="Hungama.in">
+    <title>Shin Chan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219160000 +0530" stop="20261219180000 +0530" channel="Hungama.in">
+    <title>Shin Chan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219180000 +0530" stop="20261219220000 +0530" channel="Hungama.in">
+    <title>Shin Chan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219220000 +0530" stop="20261219230000 +0530" channel="Hungama.in">
+    <title>Pokemon</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+  <programme start="20261219230000 +0530" stop="20261220010000 +0530" channel="Hungama.in">
+    <title>Shin Chan</title>
+    <icon src="https://imagekit.io" />
+  </programme>
+</tv>
