@@ -11,23 +11,17 @@
     <icon src="http://knowledgeskey.com/wp-content/uploads/2025/07/20250624_053223-1-scaled-e1752037790340.png" />
     <url>http://www.knowledgeskey.com</url>
   </channel>
+  <channel id="9X.TASHAN.in">
+    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/C615rt6l.png" />
+    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/C615rt6l.png" />
+    <url>http://www.mydishtv.in</url>
+    <display-name lang="en">9X TASHAN</display-name>
+  </channel>
   <channel id="24.GHANTA.in">
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/FFmfh6gD.png" />
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/FFmfh6gD.png" />
     <url>http://www.mydishtv.in</url>
     <display-name lang="en">24 GHANTA</display-name>
-  </channel>
-  <channel id="10.TV.in">
-    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/4vEhOFzj.png" />
-    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/4vEhOFzj.png" />
-    <url>http://www.mydishtv.in</url>
-    <display-name lang="en">10 TV</display-name>
-  </channel>
-  <channel id="9X.Jalwa.in">
-    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/images/channel/57606234341a79b1c062b10743acadcd.png" />
-    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/images/channel/57606234341a79b1c062b10743acadcd.png" />
-    <url>http://www.jio.com</url>
-    <display-name lang="en">9X Jalwa</display-name>
   </channel>
   <channel id="9XM.in">
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/c2psZdqA.png" />
@@ -35,22 +29,28 @@
     <url>http://www.mydishtv.in</url>
     <display-name lang="en">9XM</display-name>
   </channel>
-  <channel id="7S.MUSIC.in">
-    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/Ssqofjbj.png" />
-    <url>http://www.mydishtv.in</url>
-    <display-name lang="en">7S MUSIC</display-name>
-  </channel>
-  <channel id="9X.TASHAN.in">
-    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/C615rt6l.png" />
-    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/C615rt6l.png" />
-    <url>http://www.mydishtv.in</url>
-    <display-name lang="en">9X TASHAN</display-name>
-  </channel>
   <channel id="9X.JHAKAAS.in">
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/jAMLQBxF.png" />
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/jAMLQBxF.png" />
     <url>http://www.mydishtv.in</url>
     <display-name lang="en">9X JHAKAAS</display-name>
+  </channel>
+  <channel id="9X.Jalwa.in">
+    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/images/channel/57606234341a79b1c062b10743acadcd.png" />
+    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/images/channel/57606234341a79b1c062b10743acadcd.png" />
+    <url>http://www.jio.com</url>
+    <display-name lang="en">9X Jalwa</display-name>
+  </channel>
+  <channel id="7S.MUSIC.in">
+    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/Ssqofjbj.png" />
+    <url>http://www.mydishtv.in</url>
+    <display-name lang="en">7S MUSIC</display-name>
+  </channel>
+  <channel id="10.TV.in">
+    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/4vEhOFzj.png" />
+    <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/4vEhOFzj.png" />
+    <url>http://www.mydishtv.in</url>
+    <display-name lang="en">10 TV</display-name>
   </channel>
   <programme start="20261219000000 +0530" stop="20261219010000 +0530" channel="22Scope.News.in">
     <title lang="hi-IN">22Scope News</title>
@@ -2164,180 +2164,6 @@
     <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg" />
     <premiere />
   </programme>
-  <programme channel="10.TV.in" start="20261219100000 +0530" stop="20261219103000 +0530">
-    <title lang="en">10 AM News</title>
-    <desc lang="en">The host provides a detailed analysis on the latest developments and updates on key issues across various frameworks affecting the region.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28730951_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219103000 +0530" stop="20261219105700 +0530">
-    <title lang="en">Adrustam Live</title>
-    <desc lang="en">An eminent astrologer provides insight and guidance regarding horoscopes and makes predictions for the various zodiac signs, live.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p30047123_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219105700 +0530" stop="20261219110000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219110000 +0530" stop="20261219113000 +0530">
-    <title lang="en">11 AM News</title>
-    <desc lang="en">The host presents the latest social, political and economic news updates and speaks about the recent developments from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29110570_b_h9_ad.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219113000 +0530" stop="20261219115700 +0530">
-    <title lang="en">Special / News</title>
-    <desc lang="en">A reporter sheds light on a topic or issue that is in the national news; the host presents some of the latest updates, current affairs and developments.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29249205_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219115700 +0530" stop="20261219120000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219120000 +0530" stop="20261219123000 +0530">
-    <title lang="en">12 PM News &amp; World-20</title>
-    <desc lang="en">The presenter shares the top 20 relevant updates in rapid succession on current affairs transpiring from across the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108781_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219123000 +0530" stop="20261219125700 +0530">
-    <title lang="en">Gossips Garage</title>
-    <desc lang="en">The host delivers an in-depth report on major political developments and the latest gossip surrounding politicians and their parties.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108969_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219125700 +0530" stop="20261219130000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219130000 +0530" stop="20261219140000 +0530">
-    <title lang="en">Lunch Hour News</title>
-    <desc lang="en">The host offers fresh insights into recent developments and provides viewers with a comprehensive overview of emerging trends.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108976_b_h9_ae.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219140000 +0530" stop="20261219143000 +0530">
-    <title lang="en">WLD-NAT-ET-20</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109186_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219143000 +0530" stop="20261219145700 +0530">
-    <title lang="en">Special Focus</title>
-    <desc lang="en">The host presents an in-depth analysis of important political and economic news stories that impact the lives of common citizens.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109072_b_h9_ae.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219145700 +0530" stop="20261219150000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219150000 +0530" stop="20261219153000 +0530">
-    <title lang="en">3 PM News &amp; National-20</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108829_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219153000 +0530" stop="20261219155700 +0530">
-    <title lang="en">Special / Talk Of The Town</title>
-    <desc lang="en">The host talks about the ever-evolving Tollywood film industry, including the latest news about upcoming films, actors and events.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31668943_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219155700 +0530" stop="20261219160000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219160000 +0530" stop="20261219163000 +0530">
-    <title lang="en">4 PM News</title>
-    <desc lang="en">The host sheds light on the most recent news and updates on diverse issues that range from local and international politics, sports, education, science and technology prevailing across the globe.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29110601_b_h9_ad.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219163000 +0530" stop="20261219165700 +0530">
-    <title lang="en">Mana Ooru Mana Vartalu</title>
-    <desc lang="en">The host presents an analysis of various small businesses run by women and further highlights the obstacles they faced on the path to success.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p24467875_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219165700 +0530" stop="20261219170000 +0530">
-    <title lang="en">2 Minutes 12 Headlines</title>
-    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219170000 +0530" stop="20261219173000 +0530">
-    <title lang="en">5 PM News</title>
-    <desc lang="en">The host talks about the latest and most important socio-economic and political news, updates and developments making headlines.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29110614_b_h9_ad.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219173000 +0530" stop="20261219175700 +0530">
-    <title lang="en">World This Week</title>
-    <desc lang="en">The host presents some of the latest news, updates and developments pertaining to various events and incidents from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29039169_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219175700 +0530" stop="20261219183000 +0530">
-    <title lang="en">Top 10</title>
-    <desc lang="en">The host presents the top ten latest developments pertaining to the current affairs, social, economic and cultural updates of the day.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29341221_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219183000 +0530" stop="20261219190000 +0530">
-    <title lang="en">Dream Home</title>
-    <desc lang="en">The host sheds light on the latest real estate updates and suggests useful tips about picking the best house on any budget.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108938_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219190000 +0530" stop="20261219193000 +0530">
-    <title lang="en">Prime Time Debate / Solid News</title>
-    <desc lang="en">The host invites a panel of guests to engage in a debate on various pressing matters; the host presents the latest news updates from around the state and the nation.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109025_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219193000 +0530" stop="20261219195700 +0530">
-    <title lang="en">Gossips Garage</title>
-    <desc lang="en">The host delivers an in-depth report on major political developments and the latest gossip surrounding politicians and their parties.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29108969_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219195700 +0530" stop="20261219203000 +0530">
-    <title lang="en">8 PM 360 Degrees</title>
-    <desc lang="en">The host presents a comprehensive compilation of updates, developments and current affairs that have a significant impact on the lives of people.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29249165_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219203000 +0530" stop="20261219205700 +0530">
-    <title lang="en">Patas News</title>
-    <desc lang="en">The host presents a satirical report of the latest news stories about political, social, economic and cultural topics from around the region.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109013_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219205700 +0530" stop="20261219213000 +0530">
-    <title lang="en">Nonstop 90</title>
-    <desc lang="en">The host talks about the latest and most important socio-economic and political news, updates and developments of the day.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109009_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="10.TV.in" start="20261219213000 +0530" stop="20261219215700 +0530">
-    <title lang="en">Special Focus</title>
-    <desc lang="en">The host presents an in-depth analysis of important political and economic news stories that impact the lives of common citizens.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29109072_b_h9_ae.jpg?lock=880x660" />
-  </programme>
   <programme channel="10.TV.in" start="20261219215700 +0530" stop="20261219223000 +0530">
     <title lang="en">Mega Prime Time</title>
     <desc lang="en">The host delivers in-depth coverage of major events and key developments, offering a detailed analysis of the day's top stories.</desc>
@@ -2506,143 +2332,174 @@
     <category lang="en">News</category>
     <icon src="https://dtli.tmsimg.com/assets/p28730951_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219100000 +0530" stop="20261219103000 +0530">
-    <title lang="en">10 Ter News</title>
-    <desc lang="en">The host delivers the latest news stories and key updates on governance, social, economic, and political issues happening all over the world.</desc>
+  <programme channel="10.TV.in" start="20261220103000 +0530" stop="20261220105700 +0530">
+    <title lang="en">Adrustam Live</title>
+    <desc lang="en">An eminent astrologer provides insight and guidance regarding horoscopes and makes predictions for the various zodiac signs, live.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29068315_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p30047123_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219103000 +0530" stop="20261219110000 +0530">
-    <title lang="en">10 Ter News</title>
-    <desc lang="en">The host delivers the latest news stories and key updates on governance, social, economic, and political issues happening all over the world.</desc>
+  <programme channel="10.TV.in" start="20261220105700 +0530" stop="20261220110000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29068315_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219110000 +0530" stop="20261219113000 +0530">
-    <title lang="en">11 Ter Dunia</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
+  <programme channel="10.TV.in" start="20261220110000 +0530" stop="20261220113000 +0530">
+    <title lang="en">11 AM News</title>
+    <desc lang="en">The host presents the latest social, political and economic news updates and speaks about the recent developments from around the world.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29068327_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29110570_b_h9_ad.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219113000 +0530" stop="20261219120000 +0530">
-    <title lang="en">Chatpat 24</title>
-    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+  <programme channel="10.TV.in" start="20261220113000 +0530" stop="20261220115700 +0530">
+    <title lang="en">Special / News</title>
+    <desc lang="en">A reporter sheds light on a topic or issue that is in the national news; the host presents some of the latest updates, current affairs and developments.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29249205_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219120000 +0530" stop="20261219123000 +0530">
-    <title lang="en">Baror Baro Khabor</title>
+  <programme channel="10.TV.in" start="20261220115700 +0530" stop="20261220120000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31940974_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219123000 +0530" stop="20261219130000 +0530">
-    <title lang="en">Baror Baro Khabor</title>
+  <programme channel="10.TV.in" start="20261220120000 +0530" stop="20261220123000 +0530">
+    <title lang="en">12 PM News &amp; World-20</title>
+    <desc lang="en">The presenter shares the top 20 relevant updates in rapid succession on current affairs transpiring from across the world.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31940974_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108781_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219130000 +0530" stop="20261219133000 +0530">
-    <title lang="en">Akai 1 Show</title>
+  <programme channel="10.TV.in" start="20261220123000 +0530" stop="20261220125700 +0530">
+    <title lang="en">Dream Home</title>
+    <desc lang="en">The host sheds light on the latest real estate updates and suggests useful tips about picking the best house on any budget.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p34557204_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108938_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219133000 +0530" stop="20261219140000 +0530">
-    <title lang="en">Chatpat 24</title>
-    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+  <programme channel="10.TV.in" start="20261220125700 +0530" stop="20261220130000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219140000 +0530" stop="20261219143000 +0530">
-    <title lang="en">Dutanto Duto</title>
-    <desc lang="en">The host presents the latest news, major developments and current affairs pertaining to a variety of topics of national and public interest.</desc>
+  <programme channel="10.TV.in" start="20261220130000 +0530" stop="20261220140000 +0530">
+    <title lang="en">Lunch Hour News</title>
+    <desc lang="en">The host offers fresh insights into recent developments and provides viewers with a comprehensive overview of emerging trends.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31361004_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108976_b_h9_ae.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219143000 +0530" stop="20261219150000 +0530">
-    <title lang="en">Chatpat 24</title>
-    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219150000 +0530" stop="20261219153000 +0530">
-    <title lang="en">3 Te 3Minute 3 Khabor</title>
-    <desc lang="en">The host delivers three key headlines in three minutes, providing audiences with a quick digest of top stories and developments in a concise format.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31360972_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219153000 +0530" stop="20261219160000 +0530">
-    <title lang="en">Dupurer Bachhi</title>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p33517837_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219160000 +0530" stop="20261219163000 +0530">
-    <title lang="en">News Room Theke</title>
-    <desc lang="en">The host collates and presents some of the most important updates, trends and top stories that concern the public interest.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29158328_b_h9_ad.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219163000 +0530" stop="20261219170000 +0530">
-    <title lang="en">Chatpat 24</title>
-    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219170000 +0530" stop="20261219173000 +0530">
-    <title lang="en">Panchter Panch</title>
-    <desc lang="en">The host presents the latest news stories and updates pertaining to various political and socio-economic issues around the country.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971240_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219173000 +0530" stop="20261219180000 +0530">
-    <title lang="en">Khaborer Marpaych</title>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p33739065_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219180000 +0530" stop="20261219183000 +0530">
-    <title lang="en">Kolkatar 6 show</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971255_b_h9_ad.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219183000 +0530" stop="20261219190000 +0530">
-    <title lang="en">Special 24</title>
-    <desc lang="en">The host collates and presents the top twenty-four news updates, important developments and current affairs of the day in detail.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971202_b_h9_ac.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219190000 +0530" stop="20261219193000 +0530">
-    <title lang="en">Point Blank</title>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p34668070_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="24.GHANTA.in" start="20261219193000 +0530" stop="20261219200000 +0530">
-    <title lang="en">Ek Tana 24</title>
+  <programme channel="10.TV.in" start="20261220140000 +0530" stop="20261220143000 +0530">
+    <title lang="en">WLD-NAT-ET-20</title>
     <desc lang="en">Bringing the best in television.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971299_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29109186_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219200000 +0530" stop="20261219203000 +0530">
-    <title lang="en">Bangla@8</title>
-    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+  <programme channel="10.TV.in" start="20261220143000 +0530" stop="20261220145700 +0530">
+    <title lang="en">Special Focus</title>
+    <desc lang="en">The host presents an in-depth analysis of important political and economic news stories that impact the lives of common citizens.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971345_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29109072_b_h9_ae.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219203000 +0530" stop="20261219210000 +0530">
-    <title lang="en">Bangla@8</title>
-    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+  <programme channel="10.TV.in" start="20261220145700 +0530" stop="20261220150000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971345_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219210000 +0530" stop="20261219213000 +0530">
-    <title lang="en">Ja Bolbo Satti Bolbo</title>
-    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+  <programme channel="10.TV.in" start="20261220150000 +0530" stop="20261220153000 +0530">
+    <title lang="en">3 PM News &amp; National-20</title>
+    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971276_b_h9_ad.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29108829_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="24.GHANTA.in" start="20261219213000 +0530" stop="20261219220000 +0530">
-    <title lang="en">Ja Bolbo Satti Bolbo</title>
-    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+  <programme channel="10.TV.in" start="20261220153000 +0530" stop="20261220155700 +0530">
+    <title lang="en">World This Week</title>
+    <desc lang="en">The host presents some of the latest news, updates and developments pertaining to various events and incidents from around the world.</desc>
     <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29971276_b_h9_ad.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29039169_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220155700 +0530" stop="20261220160000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220160000 +0530" stop="20261220163000 +0530">
+    <title lang="en">4 PM News</title>
+    <desc lang="en">The host sheds light on the most recent news and updates on diverse issues that range from local and international politics, sports, education, science and technology prevailing across the globe.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29110601_b_h9_ad.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220163000 +0530" stop="20261220165700 +0530">
+    <title lang="en">Mana Ooru Mana Vartalu</title>
+    <desc lang="en">The host presents an analysis of various small businesses run by women and further highlights the obstacles they faced on the path to success.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p24467875_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220165700 +0530" stop="20261220170000 +0530">
+    <title lang="en">2 Minutes 12 Headlines</title>
+    <desc lang="en">The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29108819_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220170000 +0530" stop="20261220173000 +0530">
+    <title lang="en">5 PM News</title>
+    <desc lang="en">The host talks about the latest and most important socio-economic and political news, updates and developments making headlines.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29110614_b_h9_ad.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220173000 +0530" stop="20261220175700 +0530">
+    <title lang="en">Star Show</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <category lang="en">Interview</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29991885_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220175700 +0530" stop="20261220183000 +0530">
+    <title lang="en">Top 10</title>
+    <desc lang="en">The host presents the top ten latest developments pertaining to the current affairs, social, economic and cultural updates of the day.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29341221_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220183000 +0530" stop="20261220190000 +0530">
+    <title lang="en">Weekend Talk Of The Town</title>
+    <desc lang="en">The host delivers the latest entertainment updates, gossip and highlights from film, television and digital platforms in a lively and engaging format.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://dtli.tmsimg.com/assets/p30701723_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220190000 +0530" stop="20261220195700 +0530">
+    <title lang="en">Weekend Podcast With</title>
+    <desc lang="en">The host welcomes a subject-matter expert on a podcast over the weekend where they discuss and analyse technology and other aspects.</desc>
+    <category lang="en">News</category>
+    <category lang="en">Entertainment</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31669043_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220195700 +0530" stop="20261220203000 +0530">
+    <title lang="en">8 PM 360 Degrees</title>
+    <desc lang="en">The host presents a comprehensive compilation of updates, developments and current affairs that have a significant impact on the lives of people.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29249165_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220203000 +0530" stop="20261220205700 +0530">
+    <title lang="en">Patas News</title>
+    <desc lang="en">The host presents a satirical report of the latest news stories about political, social, economic and cultural topics from around the region.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29109013_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220205700 +0530" stop="20261220213000 +0530">
+    <title lang="en">Nonstop 90</title>
+    <desc lang="en">The host talks about the latest and most important socio-economic and political news, updates and developments of the day.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29109009_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220213000 +0530" stop="20261220215700 +0530">
+    <title lang="en">Special Focus</title>
+    <desc lang="en">The host presents an in-depth analysis of important political and economic news stories that impact the lives of common citizens.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29109072_b_h9_ae.jpg?lock=880x660" />
+  </programme>
+  <programme channel="10.TV.in" start="20261220215700 +0530" stop="20261220223000 +0530">
+    <title lang="en">Mega Prime Time</title>
+    <desc lang="en">The host delivers in-depth coverage of major events and key developments, offering a detailed analysis of the day's top stories.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p28931577_b_h9_aa.jpg?lock=880x660" />
   </programme>
   <programme channel="24.GHANTA.in" start="20261219220000 +0530" stop="20261219223000 +0530">
     <title lang="en">10 Khaborer Boss</title>
@@ -2794,149 +2651,143 @@
     <category lang="en">News</category>
     <icon src="https://dtli.tmsimg.com/assets/p29068315_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219100000 +0530" stop="20261219103000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220103000 +0530" stop="20261220110000 +0530">
+    <title lang="en">10 Ter News</title>
+    <desc lang="en">The host delivers the latest news stories and key updates on governance, social, economic, and political issues happening all over the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29068315_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219103000 +0530" stop="20261219110000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220110000 +0530" stop="20261220113000 +0530">
+    <title lang="en">11 Ter Dunia</title>
+    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29068327_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219110000 +0530" stop="20261219113000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220113000 +0530" stop="20261220120000 +0530">
+    <title lang="en">Chatpat 24</title>
+    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219113000 +0530" stop="20261219120000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220120000 +0530" stop="20261220123000 +0530">
+    <title lang="en">Baror Baro Khabor</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31940974_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219120000 +0530" stop="20261219123000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220123000 +0530" stop="20261220130000 +0530">
+    <title lang="en">Baror Baro Khabor</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31940974_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219123000 +0530" stop="20261219130000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220130000 +0530" stop="20261220133000 +0530">
+    <title lang="en">Akai 1 Show</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p34557204_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219130000 +0530" stop="20261219133000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220133000 +0530" stop="20261220140000 +0530">
+    <title lang="en">Chatpat 24</title>
+    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219133000 +0530" stop="20261219140000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220140000 +0530" stop="20261220143000 +0530">
+    <title lang="en">Dutanto Duto</title>
+    <desc lang="en">The host presents the latest news, major developments and current affairs pertaining to a variety of topics of national and public interest.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31361004_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219140000 +0530" stop="20261219143000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220143000 +0530" stop="20261220150000 +0530">
+    <title lang="en">Chatpat 24</title>
+    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219143000 +0530" stop="20261219150000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220150000 +0530" stop="20261220153000 +0530">
+    <title lang="en">3 Te 3Minute 3 Khabor</title>
+    <desc lang="en">The host delivers three key headlines in three minutes, providing audiences with a quick digest of top stories and developments in a concise format.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31360972_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219150000 +0530" stop="20261219153000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220153000 +0530" stop="20261220160000 +0530">
+    <title lang="en">Dupurer Bachhi</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p33517837_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219153000 +0530" stop="20261219160000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220160000 +0530" stop="20261220163000 +0530">
+    <title lang="en">News Room Theke</title>
+    <desc lang="en">The host collates and presents some of the most important updates, trends and top stories that concern the public interest.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29158328_b_h9_ad.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219160000 +0530" stop="20261219163000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220163000 +0530" stop="20261220170000 +0530">
+    <title lang="en">Chatpat 24</title>
+    <desc lang="en">The host provides information on the social, political, economic and sports updates from all over the country and the world.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29200565_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219163000 +0530" stop="20261219170000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220170000 +0530" stop="20261220173000 +0530">
+    <title lang="en">Panchter Panch</title>
+    <desc lang="en">The host presents the latest news stories and updates pertaining to various political and socio-economic issues around the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971240_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219170000 +0530" stop="20261219173000 +0530">
-    <title lang="en">Breakless - Jhakaas Hits</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220173000 +0530" stop="20261220180000 +0530">
+    <title lang="en">Khaborer Marpaych</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p33739065_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219173000 +0530" stop="20261219180000 +0530">
-    <title lang="en">Breakless - Jhakaas Hits</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220180000 +0530" stop="20261220183000 +0530">
+    <title lang="en">Kolkatar 6 show</title>
+    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971255_b_h9_ad.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219180000 +0530" stop="20261219183000 +0530">
-    <title lang="en">Breakless - Jhakaas Hits</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220183000 +0530" stop="20261220190000 +0530">
+    <title lang="en">Special 24</title>
+    <desc lang="en">The host collates and presents the top twenty-four news updates, important developments and current affairs of the day in detail.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971202_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219183000 +0530" stop="20261219190000 +0530">
-    <title lang="en">Breakless - Jhakaas Hits</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220190000 +0530" stop="20261220193000 +0530">
+    <title lang="en">Point Blank</title>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p34668070_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219190000 +0530" stop="20261219193000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220193000 +0530" stop="20261220200000 +0530">
+    <title lang="en">Ek Tana 24</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971299_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219193000 +0530" stop="20261219200000 +0530">
-    <title lang="en">SOLID HITS</title>
-    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220200000 +0530" stop="20261220203000 +0530">
+    <title lang="en">Bangla@8</title>
+    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971345_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219200000 +0530" stop="20261219203000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220203000 +0530" stop="20261220210000 +0530">
+    <title lang="en">Bangla@8</title>
+    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971345_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219203000 +0530" stop="20261219210000 +0530">
-    <title lang="en">Rapchik Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220210000 +0530" stop="20261220213000 +0530">
+    <title lang="en">Ja Bolbo Satti Bolbo</title>
+    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971276_b_h9_ad.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219210000 +0530" stop="20261219213000 +0530">
-    <title lang="en">Party De</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular, upbeat songs performed by various talented artists played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741384_b_h9_aa.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220213000 +0530" stop="20261220220000 +0530">
+    <title lang="en">Ja Bolbo Satti Bolbo</title>
+    <desc lang="en">The host sheds light on the latest news stories and significant updates from various fronts impacting people around the country.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29971276_b_h9_ad.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.JHAKAAS.in" start="20261219213000 +0530" stop="20261219220000 +0530">
-    <title lang="en">Party De</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular, upbeat songs performed by various talented artists played back to back.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29741384_b_h9_aa.jpg?lock=880x660" />
+  <programme channel="24.GHANTA.in" start="20261220220000 +0530" stop="20261220223000 +0530">
+    <title lang="en">10 Khaborer Boss</title>
+    <desc lang="en">The host presents the top 10 headlines and important developments pertaining to a variety of topics of national and international interest.</desc>
+    <category lang="en">News</category>
+    <icon src="https://dtli.tmsimg.com/assets/p31360870_b_h9_aa.jpg?lock=880x660" />
   </programme>
   <programme channel="9X.JHAKAAS.in" start="20261219220000 +0530" stop="20261219223000 +0530">
     <title lang="en">Rapchik Swag</title>
@@ -3088,147 +2939,149 @@
     <category lang="en">Music</category>
     <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219100000 +0530" stop="20261219103000 +0530">
-    <title lang="en">Tashan Da Double Punch</title>
-    <desc lang="en">A comprehensive compilation of popular music numbers performed by eminent musicians, played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220103000 +0530" stop="20261220110000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746815_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219103000 +0530" stop="20261219110000 +0530">
-    <title lang="en">Tashan Da Double Punch</title>
-    <desc lang="en">A comprehensive compilation of popular music numbers performed by eminent musicians, played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220110000 +0530" stop="20261220113000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746815_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219110000 +0530" stop="20261219113000 +0530">
-    <title lang="en">9x Tashan Super Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the hottest and foot-tapping Punjabi songs by renowned music artists is played back to back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220113000 +0530" stop="20261220120000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746802_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219113000 +0530" stop="20261219120000 +0530">
-    <title lang="en">9x Tashan Super Swag</title>
-    <desc lang="en">A comprehensive compilation of some of the hottest and foot-tapping Punjabi songs by renowned music artists is played back to back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220120000 +0530" stop="20261220123000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746802_b_h9_ac.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219120000 +0530" stop="20261219123000 +0530">
-    <title lang="en">Bade-Chote's Playlist</title>
-    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220123000 +0530" stop="20261220130000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219123000 +0530" stop="20261219130000 +0530">
-    <title lang="en">Tashan Da Punch</title>
-    <desc lang="en">A compilation of the top five popular Punjabi tracks recorded and performed by famous musicians and artists played back to back.</desc>
-    <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746818_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219130000 +0530" stop="20261219133000 +0530">
-    <title lang="en">Ullu Da Patha's Playlist</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
-    <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219133000 +0530" stop="20261219140000 +0530">
-    <title lang="en">Ullu Da Patha's Playlist</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
-    <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219140000 +0530" stop="20261219143000 +0530">
-    <title lang="en">Tashan Da Punch</title>
-    <desc lang="en">A compilation of the top five popular Punjabi tracks recorded and performed by famous musicians and artists played back to back.</desc>
-    <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746818_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219143000 +0530" stop="20261219150000 +0530">
-    <title lang="en">Ullu Da Patha's Playlist</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
-    <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219150000 +0530" stop="20261219153000 +0530">
-    <title lang="en">9X Tashan Super Dhakkad</title>
-    <desc lang="en">A comprehensive compilation of the greatest foot-tapping Punjabi hit songs is played back-to-back in order to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220130000 +0530" stop="20261220133000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29972541_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219153000 +0530" stop="20261219160000 +0530">
-    <title lang="en">9X Tashan Super Dhakkad</title>
-    <desc lang="en">A comprehensive compilation of the greatest foot-tapping Punjabi hit songs is played back-to-back in order to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220133000 +0530" stop="20261220140000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29972541_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219160000 +0530" stop="20261219163000 +0530">
-    <title lang="en">9x Tashan Ai Wala Show</title>
-    <desc lang="en">The host highlights recent advancements and news in artificial intelligence, showcasing top digital tools designed to simplify everyday tasks.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://dtli.tmsimg.com/assets/p33655724_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219163000 +0530" stop="20261219170000 +0530">
-    <title lang="en">9x Tashan Ai Wala Show</title>
-    <desc lang="en">The host highlights recent advancements and news in artificial intelligence, showcasing top digital tools designed to simplify everyday tasks.</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://dtli.tmsimg.com/assets/p33655724_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219170000 +0530" stop="20261219173000 +0530">
-    <title lang="en">Bade-Chote's Playlist</title>
-    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220140000 +0530" stop="20261220143000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219173000 +0530" stop="20261219180000 +0530">
-    <title lang="en">Yaaran Di Gedi</title>
-    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220143000 +0530" stop="20261220150000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219180000 +0530" stop="20261219183000 +0530">
-    <title lang="en">Yaaran Di Gedi</title>
-    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220150000 +0530" stop="20261220153000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219183000 +0530" stop="20261219190000 +0530">
-    <title lang="en">Yaaran Di Gedi</title>
-    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220153000 +0530" stop="20261220160000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219190000 +0530" stop="20261219193000 +0530">
-    <title lang="en">9x Tashan Cypher</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://dtli.tmsimg.com/assets/p33655717_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219193000 +0530" stop="20261219200000 +0530">
-    <title lang="en">9x Tashan Cypher</title>
-    <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://dtli.tmsimg.com/assets/p33655717_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9X.TASHAN.in" start="20261219200000 +0530" stop="20261219203000 +0530">
-    <title lang="en">9x Tashan Shayarism</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular musical numbers is played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220160000 +0530" stop="20261220163000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p32057769_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219203000 +0530" stop="20261219210000 +0530">
-    <title lang="en">9x Tashan Shayarism</title>
-    <desc lang="en">A comprehensive compilation of some of the most popular musical numbers is played back-to-back to entertain the audience.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220163000 +0530" stop="20261220170000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p32057769_b_h9_ab.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219210000 +0530" stop="20261219213000 +0530">
-    <title lang="en">Bade-Chote's Playlist</title>
-    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220170000 +0530" stop="20261220173000 +0530">
+    <title lang="en">Breakless - Jhakaas Hits</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9X.TASHAN.in" start="20261219213000 +0530" stop="20261219220000 +0530">
-    <title lang="en">Bade-Chote's Playlist</title>
-    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+  <programme channel="9X.JHAKAAS.in" start="20261220173000 +0530" stop="20261220180000 +0530">
+    <title lang="en">Breakless - Jhakaas Hits</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220180000 +0530" stop="20261220183000 +0530">
+    <title lang="en">Breakless - Jhakaas Hits</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220183000 +0530" stop="20261220190000 +0530">
+    <title lang="en">Breakless - Jhakaas Hits</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs sung by renowned artistes in various music genres is played back to back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29741615_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220190000 +0530" stop="20261220193000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220193000 +0530" stop="20261220200000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220200000 +0530" stop="20261220203000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220203000 +0530" stop="20261220210000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220210000 +0530" stop="20261220213000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220213000 +0530" stop="20261220220000 +0530">
+    <title lang="en">SOLID HITS</title>
+    <desc lang="en">A compilation of some of the greatest hits songs in popular Bollywood movies featuring renowned singers, musicians and artists.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p7859053_b_h9_ac.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.JHAKAAS.in" start="20261220220000 +0530" stop="20261220223000 +0530">
+    <title lang="en">Rapchik Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs composed and performed by renowned singers and musicians is played.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29741444_b_h9_ab.jpg?lock=880x660" />
   </programme>
   <programme channel="9X.TASHAN.in" start="20261219220000 +0530" stop="20261219223000 +0530">
     <title lang="en">Bade-Chote's Playlist</title>
@@ -3382,155 +3235,149 @@
     <category lang="en">Music</category>
     <icon src="https://dtli.tmsimg.com/assets/p29746815_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219100000 +0530" stop="20261219103000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220103000 +0530" stop="20261220110000 +0530">
+    <title lang="en">Tashan Da Double Punch</title>
+    <desc lang="en">A comprehensive compilation of popular music numbers performed by eminent musicians, played back-to-back to entertain the audience.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29746815_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219103000 +0530" stop="20261219110000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220110000 +0530" stop="20261220113000 +0530">
+    <title lang="en">9x Tashan Super Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the hottest and foot-tapping Punjabi songs by renowned music artists is played back to back to entertain the audience.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29746802_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219110000 +0530" stop="20261219113000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220113000 +0530" stop="20261220120000 +0530">
+    <title lang="en">9x Tashan Super Swag</title>
+    <desc lang="en">A comprehensive compilation of some of the hottest and foot-tapping Punjabi songs by renowned music artists is played back to back to entertain the audience.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29746802_b_h9_ac.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219113000 +0530" stop="20261219120000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220120000 +0530" stop="20261220123000 +0530">
+    <title lang="en">Bade-Chote's Playlist</title>
+    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219120000 +0530" stop="20261219123000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219123000 +0530" stop="20261219130000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219130000 +0530" stop="20261219133000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219133000 +0530" stop="20261219140000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219140000 +0530" stop="20261219143000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219143000 +0530" stop="20261219150000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219150000 +0530" stop="20261219153000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219153000 +0530" stop="20261219160000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219160000 +0530" stop="20261219163000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219163000 +0530" stop="20261219170000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219170000 +0530" stop="20261219173000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219173000 +0530" stop="20261219180000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219180000 +0530" stop="20261219183000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219183000 +0530" stop="20261219190000 +0530">
-    <title lang="en">9XM Bazillion Views</title>
-    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219190000 +0530" stop="20261219193000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219193000 +0530" stop="20261219200000 +0530">
-    <title lang="en">9XM Super Swag</title>
-    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="9XM.in" start="20261219200000 +0530" stop="20261219203000 +0530">
-    <title lang="en">9xm Shayarism</title>
-    <desc lang="en">A comprehensive compilation of soothing and melodious songs performed by popular artists and musicians is played back-to-back.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220123000 +0530" stop="20261220130000 +0530">
+    <title lang="en">Tashan Da Punch</title>
+    <desc lang="en">A compilation of the top five popular Punjabi tracks recorded and performed by famous musicians and artists played back to back.</desc>
     <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p30510330_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29746818_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219203000 +0530" stop="20261219210000 +0530">
-    <title lang="en">9xm Shayarism</title>
-    <desc lang="en">A comprehensive compilation of soothing and melodious songs performed by popular artists and musicians is played back-to-back.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220130000 +0530" stop="20261220133000 +0530">
+    <title lang="en">Ullu Da Patha's Playlist</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
     <category lang="en">Musical</category>
-    <icon src="https://dtli.tmsimg.com/assets/p30510330_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219210000 +0530" stop="20261219211500 +0530">
-    <title lang="en">9XM Music Idhar Hai</title>
-    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+  <programme channel="9X.TASHAN.in" start="20261220133000 +0530" stop="20261220140000 +0530">
+    <title lang="en">Ullu Da Patha's Playlist</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
+    <category lang="en">Musical</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219211500 +0530" stop="20261219213000 +0530">
-    <title lang="en">9XM Music Idhar Hai</title>
-    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
-    <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+  <programme channel="9X.TASHAN.in" start="20261220140000 +0530" stop="20261220143000 +0530">
+    <title lang="en">Tashan Da Punch</title>
+    <desc lang="en">A compilation of the top five popular Punjabi tracks recorded and performed by famous musicians and artists played back to back.</desc>
+    <category lang="en">Musical</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746818_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="9XM.in" start="20261219213000 +0530" stop="20261219220000 +0530">
-    <title lang="en">9XM Music Idhar Hai</title>
-    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
+  <programme channel="9X.TASHAN.in" start="20261220143000 +0530" stop="20261220150000 +0530">
+    <title lang="en">Ullu Da Patha's Playlist</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular songs by renowned artists from across the country is played back to back.</desc>
+    <category lang="en">Musical</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746821_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220150000 +0530" stop="20261220153000 +0530">
+    <title lang="en">9X Tashan Super Dhakkad</title>
+    <desc lang="en">A comprehensive compilation of the greatest foot-tapping Punjabi hit songs is played back-to-back in order to entertain the audience.</desc>
     <category lang="en">Music</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+    <icon src="https://dtli.tmsimg.com/assets/p29972541_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220153000 +0530" stop="20261220160000 +0530">
+    <title lang="en">9X Tashan Super Dhakkad</title>
+    <desc lang="en">A comprehensive compilation of the greatest foot-tapping Punjabi hit songs is played back-to-back in order to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29972541_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220160000 +0530" stop="20261220163000 +0530">
+    <title lang="en">9x Tashan Reelstar</title>
+    <desc lang="en">Talented dancers from every corner of the country share their performances to foot-tapping music, showcasing their skills to win the title.</desc>
+    <category lang="en">Music</category>
+    <category lang="en">Dance</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746800_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220163000 +0530" stop="20261220170000 +0530">
+    <title lang="en">9x Tashan Reelstar</title>
+    <desc lang="en">Talented dancers from every corner of the country share their performances to foot-tapping music, showcasing their skills to win the title.</desc>
+    <category lang="en">Music</category>
+    <category lang="en">Dance</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746800_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220170000 +0530" stop="20261220173000 +0530">
+    <title lang="en">Bade-Chote's Playlist</title>
+    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220173000 +0530" stop="20261220180000 +0530">
+    <title lang="en">Yaaran Di Gedi</title>
+    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220180000 +0530" stop="20261220183000 +0530">
+    <title lang="en">Yaaran Di Gedi</title>
+    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220183000 +0530" stop="20261220190000 +0530">
+    <title lang="en">Yaaran Di Gedi</title>
+    <desc lang="en">A comprehensive compilation of popular songs composed and performed by talented artists is played back-to-back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29746823_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220190000 +0530" stop="20261220193000 +0530">
+    <title lang="en">9x Tashan Cypher</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://dtli.tmsimg.com/assets/p33655717_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220193000 +0530" stop="20261220200000 +0530">
+    <title lang="en">9x Tashan Cypher</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://dtli.tmsimg.com/assets/p33655717_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220200000 +0530" stop="20261220203000 +0530">
+    <title lang="en">9x Tashan Shayarism</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular musical numbers is played back-to-back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p32057769_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220203000 +0530" stop="20261220210000 +0530">
+    <title lang="en">9x Tashan Shayarism</title>
+    <desc lang="en">A comprehensive compilation of some of the most popular musical numbers is played back-to-back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p32057769_b_h9_ab.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220210000 +0530" stop="20261220213000 +0530">
+    <title lang="en">Bade-Chote's Playlist</title>
+    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220213000 +0530" stop="20261220220000 +0530">
+    <title lang="en">Bade-Chote's Playlist</title>
+    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9X.TASHAN.in" start="20261220220000 +0530" stop="20261220223000 +0530">
+    <title lang="en">Bade-Chote's Playlist</title>
+    <desc lang="en">A compilation of some of the most popular and melodious songs sung and composed by talented artists is played back-to-back.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p10801291_b_h9_aa.jpg?lock=880x660" />
   </programme>
   <programme channel="9XM.in" start="20261219220000 +0530" stop="20261219223000 +0530">
     <title lang="en">9XM Music Idhar Hai</title>
@@ -3681,5 +3528,155 @@
     <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
     <category lang="en">Music</category>
     <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220103000 +0530" stop="20261220110000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220110000 +0530" stop="20261220113000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220113000 +0530" stop="20261220120000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220120000 +0530" stop="20261220123000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220123000 +0530" stop="20261220130000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220130000 +0530" stop="20261220133000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220133000 +0530" stop="20261220140000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220140000 +0530" stop="20261220143000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220143000 +0530" stop="20261220150000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220150000 +0530" stop="20261220153000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220153000 +0530" stop="20261220160000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220160000 +0530" stop="20261220163000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220163000 +0530" stop="20261220170000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220170000 +0530" stop="20261220173000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220173000 +0530" stop="20261220180000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220180000 +0530" stop="20261220183000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220183000 +0530" stop="20261220190000 +0530">
+    <title lang="en">9XM Bazillion Views</title>
+    <desc lang="en">A comprehensive compilation of the most popular and best-loved songs from some of the biggest names in music is played back to back to entertain the audience.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726538_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220190000 +0530" stop="20261220193000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220193000 +0530" stop="20261220200000 +0530">
+    <title lang="en">9XM Super Swag</title>
+    <desc lang="en">A curated collection of timeless and iconic songs, featuring renowned artists and musicians, is played in rapid succession.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726567_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220200000 +0530" stop="20261220203000 +0530">
+    <title lang="en">9xm Shayarism</title>
+    <desc lang="en">A comprehensive compilation of soothing and melodious songs performed by popular artists and musicians is played back-to-back.</desc>
+    <category lang="en">Musical</category>
+    <icon src="https://dtli.tmsimg.com/assets/p30510330_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220203000 +0530" stop="20261220210000 +0530">
+    <title lang="en">9xm Shayarism</title>
+    <desc lang="en">A comprehensive compilation of soothing and melodious songs performed by popular artists and musicians is played back-to-back.</desc>
+    <category lang="en">Musical</category>
+    <icon src="https://dtli.tmsimg.com/assets/p30510330_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220210000 +0530" stop="20261220211500 +0530">
+    <title lang="en">9XM Music Idhar Hai</title>
+    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220211500 +0530" stop="20261220213000 +0530">
+    <title lang="en">9XM Music Idhar Hai</title>
+    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220213000 +0530" stop="20261220220000 +0530">
+    <title lang="en">9XM Music Idhar Hai</title>
+    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
+  </programme>
+  <programme channel="9XM.in" start="20261220220000 +0530" stop="20261220223000 +0530">
+    <title lang="en">9XM Music Idhar Hai</title>
+    <desc lang="en">A comprehensive compilation of some of the hit songs composed by renowned artists and musicians is played back-to-back along with some popular jokes.</desc>
+    <category lang="en">Music</category>
+    <icon src="https://dtli.tmsimg.com/assets/p29726517_b_h9_aa.jpg?lock=880x660" />
   </programme>
 </tv>
