@@ -4,12 +4,19 @@ import os
 
 SOURCE_FILES = [
     "hong-kong/epg.xml",
+    "hong-kong/epg.xml.gz",
     "india/epg.xml",
+    "india/epg.xml.gz",
     "india/tvin.xml",
+    "india/tvin.xml.gz",
     "india/tvgenie.xml",
-    "united-kingdom/epgshare.xml",
+    "india/tvgenie.xml.gz",
+    "united-kingdom/epg.xml",
+    "united-kingdom/epg.xml.gz",
     "united-states-of-america/epg.xml",
+    "united-states-of-america/epg.xml.gz",
     "singapore/epg.xml",
+    "singapore/epg.xml.gz",
 ]
 
 seen_channels = set()
