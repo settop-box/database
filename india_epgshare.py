@@ -50,10 +50,10 @@ final_xml = "\n".join(
     + ['</tv>']
 )
 
-with open("india/epgshare.xml", "w", encoding="utf-8") as f:
+with open("india/epg.xml", "w", encoding="utf-8") as f:
     f.write(final_xml)
 
-with gzip.open("india/epgshare.xml.gz", "wb") as f_gz:
+with gzip.open("india/epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
-print("Successfully saved india/epgshare.xml and india/epgshare.xml.gz!")
+print("Successfully saved india/epg.xml and india/epg.xml.gz!")
