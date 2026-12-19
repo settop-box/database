@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests
-      - run: python hong_kong.py
+      - run: python hong_kong_epgshare.py
       - run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
