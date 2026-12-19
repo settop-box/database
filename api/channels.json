@@ -2,1149 +2,1477 @@
   {
     "id": "AndTV.us",
     "name": "&TV",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Zee Entertainment Enterprises",
-    "owners": "Zee Entertainment Enterprises Ltd.",
+    "owners": [
+      "Zee Entertainment Enterprises Ltd."
+    ],
     "country": "US",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
     "launched": "2015-03-02",
-    "closed": "",
-    "replaced_by": "",
+    "closed": null,
+    "replaced_by": null,
     "website": "https://www.zee5.com/tv-shows/details/and-tv/0-9-zeetv"
   },
   {
     "id": "9XJhakaas.in",
     "name": "9X Jhakaas",
-    "alt_names": "",
-    "network": "",
-    "owners": "9X Media",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "9X Media"
+    ],
     "country": "IN",
-    "categories": "music",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "music"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AajTak.in",
     "name": "Aaj Tak",
-    "alt_names": "",
-    "network": "",
-    "owners": "TV Today Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "TV Today Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": "https://aajtak.in"
   },
   {
     "id": "AakaashAath.in",
     "name": "Aakaash Aath",
-    "alt_names": "",
-    "network": "",
-    "owners": "Gautam Basu",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Gautam Basu"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaBhajan.in",
     "name": "Aastha Bhajan",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaGujarati.in",
     "name": "Aastha Gujarati",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaKannada.in",
     "name": "Aastha Kannada",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaPrime1.in",
     "name": "Aastha Prime 1",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaTamil.in",
     "name": "Aastha Tamil",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaTelugu.in",
     "name": "Aastha Telugu",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AasthaTV.in",
     "name": "Aastha TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "IN",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Aastha.gb",
     "name": "Aastha UK Europe",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "GB",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Aastha.us",
     "name": "Aastha USA Canada",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aastha Broadcasting Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aastha Broadcasting Network"
+    ],
     "country": "US",
-    "categories": "religious",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "religious"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABNAndhraJyoti.in",
     "name": "ABN Andhra Jyoti",
-    "alt_names": "",
-    "network": "",
-    "owners": "Aamoda Broadcasting Company",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Aamoda Broadcasting Company"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPAnanda.in",
     "name": "ABP Ananda",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPAsmita.in",
     "name": "ABP Asmita",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPGanga.in",
     "name": "ABP Ganga",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPMajha.in",
     "name": "ABP Majha",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPNews.in",
     "name": "ABP News",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "ABPSanjha.in",
     "name": "ABP Sanjha",
-    "alt_names": "",
-    "network": "",
-    "owners": "ABP Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "ABP Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AKDCalcuttaNews.in",
     "name": "AKD Calcutta News",
-    "alt_names": "",
-    "network": "",
-    "owners": "AKD Group",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "AKD Group"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AllTimeMovies.in",
     "name": "All Time Movies",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "movies",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "AsianetSuvarnaNews.in",
     "name": "Asianet Suvarna News",
-    "alt_names": "",
-    "network": "",
-    "owners": "Asianet News Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Asianet News Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AssamTalks.in",
     "name": "Assam Talks",
-    "alt_names": "",
-    "network": "",
-    "owners": "Rockland Media & Communication",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Rockland Media & Communication"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "AyushTV.in",
     "name": "Ayush TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "Kamadhenu Telefilms",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Kamadhenu Telefilms"
+    ],
     "country": "IN",
-    "categories": "lifestyle",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "lifestyle"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Dangal2.in",
     "name": "Dangal 2",
-    "alt_names": "",
-    "network": "",
-    "owners": "Enterr10 Television Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Enterr10 Television Network"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DangalTV.in",
     "name": "Dangal TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "Enterr10 Television Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Enterr10 Television Network"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Darshan24.in",
     "name": "Darshan 24",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "religious",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "DarshanaTV.in",
     "name": "Darshana TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "entertainment",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "DDArunPrabha.in",
     "name": "DD Arun Prabha",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDAssam.in",
     "name": "DD Assam",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDBangla.in",
     "name": "DD Bangla",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDBharati.in",
     "name": "DD Bharati",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDBihar.in",
     "name": "DD Bihar",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDChandana.in",
     "name": "DD Chandana",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDChhattisgarh.in",
     "name": "DD Chhattisgarh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDGirnar.in",
     "name": "DD Girnar",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDGoa.in",
     "name": "DD Goa",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDHaryana.in",
     "name": "DD Haryana",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDHimachalPradesh.in",
     "name": "DD Himachal Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDIndia.in",
     "name": "DD India",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDJharkhand.in",
     "name": "DD Jharkhand",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDKashir.in",
     "name": "DD Kashir",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDKisan.in",
     "name": "DD Kisan",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDMadhyaPradesh.in",
     "name": "DD Madhya Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDMalayalam.in",
     "name": "DD Malayalam",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDManipur.in",
     "name": "DD Manipur",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDMeghalaya.in",
     "name": "DD Meghalaya",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDMizoram.in",
     "name": "DD Mizoram",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDNagaland.in",
     "name": "DD Nagaland",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDNational.in",
     "name": "DD National",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDNews.in",
     "name": "DD News",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDOdia.in",
     "name": "DD Odia",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDPunjabi.in",
     "name": "DD Punjabi",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDRajasthan.in",
     "name": "DD Rajasthan",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDSahyadri.in",
     "name": "DD Sahyadri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDSaptagiri.in",
     "name": "DD Saptagiri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDSports.in",
     "name": "DD Sports",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "sports",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "sports"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDTamil.in",
     "name": "DD Tamil",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDTripura.in",
     "name": "DD Tripura",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDUrdu.in",
     "name": "DD Urdu",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDUttarPradesh.in",
     "name": "DD Uttar Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDUttarakhand.in",
     "name": "DD Uttarakhand",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DDYadagiri.in",
     "name": "DD Yadagiri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
-    "owners": "Prasar Bharati",
+    "owners": [
+      "Prasar Bharati"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "DY365.in",
     "name": "DY 365",
-    "alt_names": "",
-    "network": "",
-    "owners": "Brahmaputra Tele Productions",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Brahmaputra Tele Productions"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "GoodNewsToday.in",
     "name": "Good News Today",
-    "alt_names": "",
-    "network": "",
-    "owners": "TV Today Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "TV Today Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "IndiaToday.in",
     "name": "India Today",
-    "alt_names": "",
-    "network": "",
-    "owners": "TV Today Network",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "TV Today Network"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "JonackTV.in",
     "name": "Jonack TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "Bravo Entertainment",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Bravo Entertainment"
+    ],
     "country": "IN",
-    "categories": "general",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "general"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "NEBharat24.in",
     "name": "NE Bharat24",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "news",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "News18AssamNorthEast.in",
     "name": "News18 Assam North-East",
-    "alt_names": "",
+    "alt_names": null,
     "network": "News18",
-    "owners": "Network18",
+    "owners": [
+      "Network18"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "NewsLive.in",
     "name": "News Live",
-    "alt_names": "",
-    "network": "",
-    "owners": "Pride East Entertainments",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Pride East Entertainments"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "NKTV24x7.in",
     "name": "NK TV 24x7",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "news",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "PearTV.in",
     "name": "Pear TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "entertainment",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "PragNews.in",
     "name": "Prag News",
-    "alt_names": "",
-    "network": "",
-    "owners": "AM Television",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "AM Television"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "PrathamKhabar24x7.in",
     "name": "Pratham Khabar 24x7",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "news",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "PratidinTime.in",
     "name": "Pratidin Time",
-    "alt_names": "",
-    "network": "",
-    "owners": "Sadhin Group",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Sadhin Group"
+    ],
     "country": "IN",
-    "categories": "news",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "news"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Ramdhenu.in",
     "name": "Ramdhenu",
-    "alt_names": "",
-    "network": "",
-    "owners": "Pride East Entertainments",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Pride East Entertainments"
+    ],
     "country": "IN",
-    "categories": "music",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "music"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Rang.in",
     "name": "Rang",
-    "alt_names": "",
-    "network": "",
-    "owners": "Pride East Entertainments",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "Pride East Entertainments"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Rengoni.in",
     "name": "Rengoni",
-    "alt_names": "",
-    "network": "",
-    "owners": "AM Television",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "AM Television"
+    ],
     "country": "IN",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "SonyKal.us",
     "name": "Sony Kal",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Sony",
-    "owners": "Culver Max Entertainment",
+    "owners": [
+      "Culver Max Entertainment"
+    ],
     "country": "US",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   },
   {
     "id": "Spondon.in",
     "name": "Spondon",
-    "alt_names": "",
-    "network": "",
-    "owners": "IN",
+    "alt_names": null,
+    "network": null,
+    "owners": [
+      "IN"
+    ],
     "country": "entertainment",
-    "categories": "FALSE",
-    "is_nsfw": "",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
+    "categories": [
+      "FALSE"
+    ],
+    "is_nsfw": null,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
     "website": null
   },
   {
     "id": "ZeeTV.gb",
     "name": "Zee TV",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Zee Entertainment Enterprises",
-    "owners": "Zee Entertainment Enterprises Ltd.",
+    "owners": [
+      "Zee Entertainment Enterprises Ltd."
+    ],
     "country": "GB",
-    "categories": "entertainment",
-    "is_nsfw": "FALSE",
-    "launched": "",
-    "closed": "",
-    "replaced_by": "",
-    "website": ""
+    "categories": [
+      "entertainment"
+    ],
+    "is_nsfw": false,
+    "launched": null,
+    "closed": null,
+    "replaced_by": null,
+    "website": null
   }
 ]
