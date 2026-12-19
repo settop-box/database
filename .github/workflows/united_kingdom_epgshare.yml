@@ -1,4 +1,4 @@
-name: Update UK EPGShare
+name: Update United Kingdom EPGShare
 
 on:
   schedule:
@@ -22,4 +22,4 @@ jobs:
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add united-kingdom/epg.xml united-kingdom/epg.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update UK EPGShare" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update United Kingdom EPGShare" && git push)
