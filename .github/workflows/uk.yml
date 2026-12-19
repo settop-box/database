@@ -1,0 +1,25 @@
+name: Update UK EPG
+
+on:
+  schedule:
+    - cron: '30 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-uk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python uk.py
+      - run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add uk/epg.xml uk/epg.xml.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update UK EPG" && git push)
