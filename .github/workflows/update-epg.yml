@@ -1,0 +1,38 @@
+name: Update Merged EPG
+
+on:
+  schedule:
+    # Har 6 ghante me automatically run hoga (UTC time)
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # Manual run button ke liye
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install required packages
+        run: |
+          pip install requests beautifulsoup4
+
+      - name: Run EPG Scraper Script
+        run: |
+          python scraper.py
+
+      - name: Commit and Push updated EPG files
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add epg.xml epg.xml.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update EPG XML" && git push)
