@@ -19,6 +19,7 @@ jobs:
       - run: pip install requests beautifulsoup4
       - name: Run all EPG scrapers
         run: |
+          python epgshere01_epgshare.py
           python hong_kong_epgshare.py
           python india_epgshare.py
           python united_kingdom_epgshare.py
