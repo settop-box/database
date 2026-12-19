@@ -26,13 +26,14 @@ jobs:
         run: |
           pip install requests beautifulsoup4
 
-      - name: Run EPG Scraper Script
+      - name: Create india folder and Run EPG Scraper Script
         run: |
+          mkdir -p india
           python scraper.py
 
       - name: Commit and Push updated EPG files
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add epg.xml epg.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update EPG XML" && git push)
+          git add india/epg.xml india/epg.xml.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update India EPG XML" && git push)
