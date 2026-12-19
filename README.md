@@ -1,4 +1,4 @@
-# FTA - EPG + M3U
+# FTA - EPG 
 
 Sab Indian Languages + All Channels + Other Countries EPG
 
