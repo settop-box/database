@@ -40,7 +40,7 @@ for source in EPGSHARE_SOURCES:
     except Exception as e:
         print(f"Error fetching {source['name']} EPG: {e}")
 
-os.makedirs("usa", exist_ok=True)
+os.makedirs("united-states-of-america", exist_ok=True)
 final_xml = "\n".join(
     ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="USAEPG">']
     + channel_tags
@@ -48,10 +48,10 @@ final_xml = "\n".join(
     + ['</tv>']
 )
 
-with open("usa/epg.xml", "w", encoding="utf-8") as f:
+with open("united-states-of-america/epg.xml", "w", encoding="utf-8") as f:
     f.write(final_xml)
 
-with gzip.open("usa/epg.xml.gz", "wb") as f_gz:
+with gzip.open("united-states-of-america/epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
-print("Successfully saved usa/epg.xml and usa/epg.xml.gz!")
+print("Successfully saved united-states-of-america/epg.xml and united-states-of-america/epg.xml.gz!")
