@@ -10,17 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Install deps
         run: pip install requests beautifulsoup4
-
-      - name: Build EPG + Guides
+      - name: Build EPG + Guides + API + Locales
         run: python scraper.py
-
-      - name: Commit Guides + EPG
+      - name: Commit Sab Kuch
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
-          git add data/guides.csv api/guides.json epg.xml epg.xml.gz
+          git add data/ api/ locales/ epg.xml epg.xml.gz
           git commit -m "Auto update: $(date -u +'%Y-%m-%d %H:%M')" || echo "Kuch naya nahi"
           git push
