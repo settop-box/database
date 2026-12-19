@@ -1,0 +1,26 @@
+name: Auto Update Guides + EPG
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 0 * * *'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install deps
+        run: pip install requests beautifulsoup4
+
+      - name: Build EPG + Guides
+        run: python scraper.py
+
+      - name: Commit Guides + EPG
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data/guides.csv api/guides.json epg.xml epg.xml.gz
+          git commit -m "Auto update: $(date -u +'%Y-%m-%d %H:%M')" || echo "Kuch naya nahi"
+          git push
