@@ -46,7 +46,7 @@ for source in EPGSHARE_SOURCES:
     except Exception as e:
         print(f"Error fetching {source['name']} EPG: {e}")
 
-os.makedirs("india", exist_ok=True)
+os.makedirs("epgshere01", exist_ok=True)
 final_xml = "\n".join(
     ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="EPGShare01">']
     + channel_tags
@@ -54,10 +54,10 @@ final_xml = "\n".join(
     + ['</tv>']
 )
 
-with open("india/epgshare.xml", "w", encoding="utf-8") as f:
+with open("epgshere01/epg.xml", "w", encoding="utf-8") as f:
     f.write(final_xml)
 
-with gzip.open("india/epgshare.xml.gz", "wb") as f_gz:
+with gzip.open("epgshere01/epg.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
-print("Successfully saved india/epgshare.xml and india/epgshare.xml.gz!")
+print("Successfully saved epgshere01/epg.xml and epgshere01/epg.xml.gz!")
