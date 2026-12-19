@@ -1,4 +1,4 @@
-name: Update United States Of America EPG
+name: Update United States Of America EPGShare
 
 on:
   schedule:
@@ -22,4 +22,4 @@ jobs:
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add united-states-of-america/epg.xml united-states-of-america/epg.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update United States Of America EPG" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update United States Of America EPGShare" && git push)
