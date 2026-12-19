@@ -3,1170 +3,1721 @@
     "channel": "9XJhakaas.in",
     "feed": "SD",
     "name": "9X Jhakaas",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "9X Media",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mar",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AajTak.in",
     "feed": "SD",
     "name": "Aaj Tak",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "TV Today Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AajTak.in",
     "feed": "HD",
     "name": "Aaj Tak HD",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "TV Today Network",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "AakaashAath.in",
     "feed": "SD",
     "name": "Aakaash Aath",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Gautam Basu",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaBhajan.in",
     "feed": "SD",
     "name": "Aastha Bhajan",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaGujarati.in",
     "feed": "SD",
     "name": "Aastha Gujarati",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "guj",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaKannada.in",
     "feed": "SD",
     "name": "Aastha Kannada",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "kan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaPrime1.in",
     "feed": "SD",
     "name": "Aastha Prime 1",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaTamil.in",
     "feed": "SD",
     "name": "Aastha Tamil",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tam",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaTelugu.in",
     "feed": "SD",
     "name": "Aastha Telugu",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tel",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AasthaTV.in",
     "feed": "HD",
     "name": "Aastha TV HD",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "Aastha.gb",
     "feed": "UKEurope",
     "name": "Aastha UK Europe",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/GB",
-    "timezones": "Europe/London",
-    "languages": "hin;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/GB"
+    ],
+    "timezones": [
+      "Europe/London"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Aastha.us",
     "feed": "USACanada",
     "name": "Aastha USA Canada",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aastha Broadcasting Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/US; c/CA",
-    "timezones": "America/New_York",
-    "languages": "hin;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/US",
+      "c/CA"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABNAndhraJyoti.in",
     "feed": "HD",
     "name": "ABN Andhra Jyoti HD",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Aamoda Broadcasting Company",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tel",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "ABPAnanda.in",
     "feed": "SD",
     "name": "ABP Ananda",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABPAsmita.in",
     "feed": "SD",
     "name": "ABP Asmita",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "guj",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABPGanga.in",
     "feed": "SD",
     "name": "ABP Ganga",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABPMajha.in",
     "feed": "SD",
     "name": "ABP Majha",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mar",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABPNews.in",
     "feed": "SD",
     "name": "ABP News",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ABPSanjha.in",
     "feed": "SD",
     "name": "ABP Sanjha",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "ABP Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "pan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "pan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AKDCalcuttaNews.in",
     "feed": "SD",
     "name": "AKD Calcutta News",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "AKD Group",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AllTimeMovies.in",
     "feed": "SD",
     "name": "All Time Movies",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AndTV.us",
     "feed": "International",
     "name": "&TV HD International",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Zee Entertainment Enterprises",
     "owners": "Zee Entertainment Enterprises Ltd.",
-    "is_main": "TRUE",
-    "broadcast_area": "c/US",
-    "timezones": "America/New_York",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/US"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "AnmolCinema.in",
     "feed": "SD",
     "name": "Anmol Cinema",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AsianetSuvarnaNews.in",
     "feed": "SD",
     "name": "Asianet Suvarna News",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Asianet News Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "kan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AssamTalks.in",
     "feed": "SD",
     "name": "Assam Talks",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Rockland Media & Communication",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "AyushTV.in",
     "feed": "SD",
     "name": "Ayush TV",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Kamadhenu Telefilms",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "kan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Dangal2.in",
     "feed": "SD",
     "name": "Dangal 2",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Enterr10 Television Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DangalTV.in",
     "feed": "SD",
     "name": "Dangal TV",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Enterr10 Television Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Darshan24.in",
     "feed": "SD",
     "name": "Darshan 24",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DarshanaTV.in",
     "feed": "SD",
     "name": "Darshana TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mal",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mal"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDArunPrabha.in",
     "feed": "SD",
     "name": "DD Arun Prabha",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDAssam.in",
     "feed": "SD",
     "name": "DD Assam",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDBangla.in",
     "feed": "SD",
     "name": "DD Bangla",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDBharati.in",
     "feed": "SD",
     "name": "DD Bharati",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDBihar.in",
     "feed": "SD",
     "name": "DD Bihar",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDChandana.in",
     "feed": "SD",
     "name": "DD Chandana",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "kan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDChhattisgarh.in",
     "feed": "SD",
     "name": "DD Chhattisgarh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDGirnar.in",
     "feed": "HD",
     "name": "DD Girnar HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "guj",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "guj"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDGoa.in",
     "feed": "SD",
     "name": "DD Goa",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "kon;mar",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "kon",
+      "mar"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDHaryana.in",
     "feed": "SD",
     "name": "DD Haryana",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDHimachalPradesh.in",
     "feed": "SD",
     "name": "DD Himachal Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDIndia.in",
     "feed": "SD",
     "name": "DD India",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDIndia.in",
     "feed": "HD",
     "name": "DD India HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "eng",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDJharkhand.in",
     "feed": "SD",
     "name": "DD Jharkhand",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDKashir.in",
     "feed": "SD",
     "name": "DD Kashir",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "urd;kas",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "urd",
+      "kas"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDKisan.in",
     "feed": "SD",
     "name": "DD Kisan",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDKisan.in",
     "feed": "HD",
     "name": "DD Kisan HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDMadhyaPradesh.in",
     "feed": "SD",
     "name": "DD Madhya Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDMalayalam.in",
     "feed": "SD",
     "name": "DD Malayalam",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mal",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mal"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDManipur.in",
     "feed": "SD",
     "name": "DD Manipur",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mni",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mni"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDMeghalaya.in",
     "feed": "SD",
     "name": "DD Meghalaya",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDMizoram.in",
     "feed": "SD",
     "name": "DD Mizoram",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "miz",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "miz"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDNagaland.in",
     "feed": "SD",
     "name": "DD Nagaland",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDNational.in",
     "feed": "SD",
     "name": "DD National",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDNational.in",
     "feed": "HD",
     "name": "DD National HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDNews.in",
     "feed": "SD",
     "name": "DD News",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDNews.in",
     "feed": "HD",
     "name": "DD News HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin;eng",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDOdia.in",
     "feed": "SD",
     "name": "DD Odia",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ori",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ori"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDPunjabi.in",
     "feed": "SD",
     "name": "DD Punjabi",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "pan",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "pan"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDRajasthan.in",
     "feed": "SD",
     "name": "DD Rajasthan",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDSahyadri.in",
     "feed": "SD",
     "name": "DD Sahyadri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "mar",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "mar"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDSaptagiri.in",
     "feed": "SD",
     "name": "DD Saptagiri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tel",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDSports.in",
     "feed": "SD",
     "name": "DD Sports",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDSports.in",
     "feed": "HD",
     "name": "DD Sports HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin;eng",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin",
+      "eng"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDTamil.in",
     "feed": "SD",
     "name": "DD Tamil",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tam",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDTamil.in",
     "feed": "HD",
     "name": "DD Tamil HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "FALSE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tam",
+    "is_main": false,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tam"
+    ],
     "video_format": "1080p"
   },
   {
     "channel": "DDTripura.in",
     "feed": "SD",
     "name": "DD Tripura",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDUrdu.in",
     "feed": "SD",
     "name": "DD Urdu",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "urd",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "urd"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDUttarPradesh.in",
     "feed": "SD",
     "name": "DD Uttar Pradesh",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDUttarakhand.in",
     "feed": "SD",
     "name": "DD Uttarakhand",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DDYadagiri.in",
     "feed": "SD",
     "name": "DD Yadagiri",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Doordarshan",
     "owners": "Prasar Bharati",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "tel",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "tel"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "DY365.in",
     "feed": "SD",
     "name": "DY 365",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Brahmaputra Tele Productions",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "GoodNewsToday.in",
     "feed": "SD",
     "name": "Good News Today",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "TV Today Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "IndiaToday.in",
     "feed": "SD",
     "name": "India Today",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "TV Today Network",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "JonackTV.in",
     "feed": "SD",
     "name": "Jonack TV",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Bravo Entertainment",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "NEBharat24.in",
     "feed": "SD",
     "name": "NE Bharat24",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "News18AssamNorthEast.in",
     "feed": "SD",
     "name": "News18 Assam North-East",
-    "alt_names": "",
+    "alt_names": null,
     "network": "News18",
     "owners": "Network18",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm;eng",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm",
+      "eng"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "NewsLive.in",
     "feed": "SD",
     "name": "News Live",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Pride East Entertainments",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "NKTV24x7.in",
     "feed": "SD",
     "name": "NK TV 24x7",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "PearTV.in",
     "feed": "SD",
     "name": "Pear TV",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "PragNews.in",
     "feed": "SD",
     "name": "Prag News",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "AM Television",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "PrathamKhabar24x7.in",
     "feed": "SD",
     "name": "Pratham Khabar 24x7",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "hin",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "PratidinTime.in",
     "feed": "SD",
     "name": "Pratidin Time",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Sadhin Group",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Ramdhenu.in",
     "feed": "SD",
     "name": "Ramdhenu",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Pride East Entertainments",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Rang.in",
     "feed": "SD",
     "name": "Rang",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "Pride East Entertainments",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Rengoni.in",
     "feed": "SD",
     "name": "Rengoni",
-    "alt_names": "",
-    "network": "",
+    "alt_names": null,
+    "network": null,
     "owners": "AM Television",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "asm",
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "asm"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "SonyKal.us",
     "feed": "SD",
     "name": "Sony Kal",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Sony",
     "owners": "Culver Max Entertainment",
-    "is_main": "TRUE",
-    "broadcast_area": "c/US",
-    "timezones": "America/New_York",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/US"
+    ],
+    "timezones": [
+      "America/New_York"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "Spondon.in",
     "feed": "SD",
     "name": "Spondon",
-    "alt_names": "",
-    "network": "",
-    "owners": "",
-    "is_main": "TRUE",
-    "broadcast_area": "c/IN",
-    "timezones": "Asia/Kolkata",
-    "languages": "ben",
+    "alt_names": null,
+    "network": null,
+    "owners": null,
+    "is_main": true,
+    "broadcast_area": [
+      "c/IN"
+    ],
+    "timezones": [
+      "Asia/Kolkata"
+    ],
+    "languages": [
+      "ben"
+    ],
     "video_format": "576p"
   },
   {
     "channel": "ZeeTV.gb",
     "feed": "HD",
     "name": "Zee TV HD",
-    "alt_names": "",
+    "alt_names": null,
     "network": "Zee Entertainment Enterprises",
     "owners": "Zee Entertainment Enterprises Ltd.",
-    "is_main": "TRUE",
-    "broadcast_area": "c/GB",
-    "timezones": "Europe/London",
-    "languages": "hin",
+    "is_main": true,
+    "broadcast_area": [
+      "c/GB"
+    ],
+    "timezones": [
+      "Europe/London"
+    ],
+    "languages": [
+      "hin"
+    ],
     "video_format": "1080p"
   }
 ]
