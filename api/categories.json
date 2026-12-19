@@ -1,11 +1,23 @@
 [
   {
+    "id": "business-news",
+    "name": "Business News"
+  },
+  {
     "id": "entertainment",
     "name": "Entertainment"
   },
   {
     "id": "general",
     "name": "General"
+  },
+  {
+    "id": "infotainment",
+    "name": "Infotainment"
+  },
+  {
+    "id": "kids",
+    "name": "Kids"
   },
   {
     "id": "lifestyle",
