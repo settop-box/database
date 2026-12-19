@@ -39,7 +39,9 @@ def parse_duration(dur_str):
         mins = int(m_match.group(1))
     return timedelta(hours=hours, minutes=mins)
 
-headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
 ist = timezone(timedelta(hours=5, minutes=30))
 default_date = datetime.now(ist).date()
 channel_tags = []
