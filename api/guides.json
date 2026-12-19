@@ -1,0 +1,922 @@
+[
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "RishteyCineplex.in",
+    "feed": "",
+    "site_id": "rishtey-cineplex",
+    "site_name": "Rishtey Cineplex"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "SonyMax.in",
+    "feed": "",
+    "site_id": "sony-max",
+    "site_name": "Sony Max"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "SonyMax2.in",
+    "feed": "",
+    "site_id": "sony-max-2",
+    "site_name": "Sony Max 2"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "ZeeCinema.in",
+    "feed": "",
+    "site_id": "zee-cinema",
+    "site_name": "Zee Cinema"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "ZeeBollywood.in",
+    "feed": "",
+    "site_id": "zee-bollywood",
+    "site_name": "Zee Bollywood"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "ZeeAnmolCinema.in",
+    "feed": "",
+    "site_id": "zee-anmol-cinema",
+    "site_name": "Zee Anmol Cinema"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "StarGold.in",
+    "feed": "",
+    "site_id": "star-gold",
+    "site_name": "Star Gold"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "StarGold2.in",
+    "feed": "",
+    "site_id": "star-gold-2",
+    "site_name": "Star Gold 2"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "StarPlus.in",
+    "feed": "",
+    "site_id": "star-plus",
+    "site_name": "Star Plus"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "ZeeTV.in",
+    "feed": "",
+    "site_id": "zee-tv",
+    "site_name": "Zee TV"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "Colors.in",
+    "feed": "",
+    "site_id": "colors",
+    "site_name": "Colors TV"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "SonySAB.in",
+    "feed": "",
+    "site_id": "sony-sab",
+    "site_name": "Sony SAB"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "MTVHD.in",
+    "feed": "",
+    "site_id": "mtv-hd",
+    "site_name": "MTV HD"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "CartoonNetwork.in",
+    "feed": "",
+    "site_id": "cartoon-network",
+    "site_name": "Cartoon Network"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "Pogo.in",
+    "feed": "",
+    "site_id": "pogo",
+    "site_name": "Pogo"
+  },
+  {
+    "site": "tvgenie.in",
+    "lang": "en",
+    "channel": "Hungama.in",
+    "feed": "",
+    "site_id": "hungama",
+    "site_name": "Hungama"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AndPictures.in",
+    "feed": "",
+    "site_id": "and-pictures",
+    "site_name": "And Pictures"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AndFlixHD.in",
+    "feed": "",
+    "site_id": "and-flix-hd",
+    "site_name": "And Flix HD"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AndTV.in",
+    "feed": "",
+    "site_id": "and-tv",
+    "site_name": "And TV"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "10TV.in",
+    "feed": "",
+    "site_id": "10tv",
+    "site_name": "10TV"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "4TVNews.in",
+    "feed": "",
+    "site_id": "4tv-news",
+    "site_name": "4TV News"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "9XJhakaas.in",
+    "feed": "",
+    "site_id": "9x-jhakaas",
+    "site_name": "9X Jhakaas"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "9XTashan.in",
+    "feed": "",
+    "site_id": "9x-tashan",
+    "site_name": "9X Tashan"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "9XM.in",
+    "feed": "",
+    "site_id": "9xm",
+    "site_name": "9XM"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "Aadinath.in",
+    "feed": "",
+    "site_id": "aadinath",
+    "site_name": "Aadinath"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AajKiKhabar.in",
+    "feed": "",
+    "site_id": "aaj-ki-khabar",
+    "site_name": "Aaj Ki Khabar"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AajTakHD.in",
+    "feed": "",
+    "site_id": "aaj-tak",
+    "site_name": "Aaj Tak HD"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AajTak.in",
+    "feed": "",
+    "site_id": "aaj-tak",
+    "site_name": "Aaj Tak"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AakashAath.in",
+    "feed": "",
+    "site_id": "aakash-aath",
+    "site_name": "Aakash Aath"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaBhajan.in",
+    "feed": "",
+    "site_id": "aastha-bhajan",
+    "site_name": "Aastha Bhajan"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaGujarati.in",
+    "feed": "",
+    "site_id": "aastha-gujarati",
+    "site_name": "Aastha Gujarati"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaKannada.in",
+    "feed": "",
+    "site_id": "aastha-kannada",
+    "site_name": "Aastha Kannada"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaTelugu.in",
+    "feed": "",
+    "site_id": "aastha-telugu",
+    "site_name": "Aastha Telugu"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaTVHD.in",
+    "feed": "",
+    "site_id": "aastha",
+    "site_name": "Aastha TV HD"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AasthaTV.in",
+    "feed": "",
+    "site_id": "aastha",
+    "site_name": "Aastha TV"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABCAustralia.in",
+    "feed": "",
+    "site_id": "abc-australia",
+    "site_name": "ABC Australia"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABNAndhraJyothy.in",
+    "feed": "",
+    "site_id": "abn-andhra-jyothy",
+    "site_name": "ABN Andhra Jyothy"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABPAnanda.in",
+    "feed": "",
+    "site_id": "abp-ananda",
+    "site_name": "ABP Ananda"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABPAsmita.in",
+    "feed": "",
+    "site_id": "abp-asmita",
+    "site_name": "ABP Asmita"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABPMajha.in",
+    "feed": "",
+    "site_id": "abp-majha",
+    "site_name": "ABP Majha"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "ABPNews.in",
+    "feed": "",
+    "site_id": "abp-news",
+    "site_name": "ABP News"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AdithyaTV.in",
+    "feed": "",
+    "site_id": "adithya-tv",
+    "site_name": "Adithya TV"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AlJazeeraEnglish.in",
+    "feed": "",
+    "site_id": "al-jazeera-english",
+    "site_name": "Al Jazeera English"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "Alankar.in",
+    "feed": "",
+    "site_id": "alankar",
+    "site_name": "Alankar"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AllTimeMovies.in",
+    "feed": "",
+    "site_id": "all-time-movies",
+    "site_name": "All Time Movies"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AmritaTV.in",
+    "feed": "",
+    "site_id": "amrita-tv",
+    "site_name": "Amrita TV"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "AssamTalks.in",
+    "feed": "",
+    "site_id": "assam-talks",
+    "site_name": "Assam Talks"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "DY365.in",
+    "feed": "",
+    "site_id": "dy365",
+    "site_name": "DY365"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "GoodNewsToday.in",
+    "feed": "",
+    "site_id": "good-news",
+    "site_name": "Good News Today"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "IndiaToday.in",
+    "feed": "",
+    "site_id": "india-today",
+    "site_name": "India Today"
+  },
+  {
+    "site": "intvschedule.com",
+    "lang": "en",
+    "channel": "JonackTV.in",
+    "feed": "",
+    "site_id": "intvschedule.com",
+    "site_name": "Jonack TV"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "COLORS.hk",
+    "feed": "",
+    "site_id": "COLORS.hk",
+    "site_name": "COLORS.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "STAR.PLUS.hk",
+    "feed": "",
+    "site_id": "STAR.PLUS.hk",
+    "site_name": "STAR.PLUS.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sony.MAX.hk",
+    "feed": "",
+    "site_id": "Sony.MAX.hk",
+    "site_name": "Sony.MAX.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sony.SAB.hk",
+    "feed": "",
+    "site_id": "Sony.SAB.hk",
+    "site_name": "Sony.SAB.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sony.TV.(India).hk",
+    "feed": "",
+    "site_id": "Sony.TV.(India).hk",
+    "site_name": "Sony.TV.(India).hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Star.Bharat.hk",
+    "feed": "",
+    "site_id": "Star.Bharat.hk",
+    "site_name": "Star.Bharat.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Star.Gold.hk",
+    "feed": "",
+    "site_id": "Star.Gold.hk",
+    "site_name": "Star.Gold.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.Cinema.International.hk",
+    "feed": "",
+    "site_id": "Zee.Cinema.International.hk",
+    "site_name": "Zee.Cinema.International.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.TV.hk",
+    "feed": "",
+    "site_id": "Zee.TV.hk",
+    "site_name": "Zee.TV.hk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "22Scope.News.in",
+    "feed": "",
+    "site_id": "22Scope.News.in",
+    "site_name": "22Scope.News.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "And.Pictures.Tv.Channel.Today.in2",
+    "feed": "",
+    "site_id": "And.Pictures.Tv.Channel.Today.in2",
+    "site_name": "And.Pictures.Tv.Channel.Today.in2"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "10.TV.in",
+    "feed": "",
+    "site_id": "10.TV.in",
+    "site_name": "10.TV.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "24.GHANTA.in",
+    "feed": "",
+    "site_id": "24.GHANTA.in",
+    "site_name": "24.GHANTA.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "7S.MUSIC.in",
+    "feed": "",
+    "site_id": "7S.MUSIC.in",
+    "site_name": "7S.MUSIC.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "9X.JHAKAAS.in",
+    "feed": "",
+    "site_id": "9X.JHAKAAS.in",
+    "site_name": "9X.JHAKAAS.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "9X.Jalwa.in",
+    "feed": "",
+    "site_id": "9X.Jalwa.in",
+    "site_name": "9X.Jalwa.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "9X.TASHAN.in",
+    "feed": "",
+    "site_id": "9X.TASHAN.in",
+    "site_name": "9X.TASHAN.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "9XM.in",
+    "feed": "",
+    "site_id": "9XM.in",
+    "site_name": "9XM.in"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Colors.Tamil.HD.sg",
+    "feed": "",
+    "site_id": "Colors.Tamil.HD.sg",
+    "site_name": "Colors.Tamil.HD.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Colors.sg",
+    "feed": "",
+    "site_id": "Colors.sg",
+    "site_name": "Colors.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "MTV.India.sg",
+    "feed": "",
+    "site_id": "MTV.India.sg",
+    "site_name": "MTV.India.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SAB.TV.sg",
+    "feed": "",
+    "site_id": "SAB.TV.sg",
+    "site_name": "SAB.TV.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SET.(HINDI).sg",
+    "feed": "",
+    "site_id": "SET.(HINDI).sg",
+    "site_name": "SET.(HINDI).sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SONY.MAX.sg",
+    "feed": "",
+    "site_id": "SONY.MAX.sg",
+    "site_name": "SONY.MAX.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "STAR.Gold.sg",
+    "feed": "",
+    "site_id": "STAR.Gold.sg",
+    "site_name": "STAR.Gold.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "STAR.Plus.sg",
+    "feed": "",
+    "site_id": "STAR.Plus.sg",
+    "site_name": "STAR.Plus.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sony.YAY!.sg",
+    "feed": "",
+    "site_id": "Sony.YAY!.sg",
+    "site_name": "Sony.YAY!.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Star.Bharat.sg",
+    "feed": "",
+    "site_id": "Star.Bharat.sg",
+    "site_name": "Star.Bharat.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Star.Maa.sg",
+    "feed": "",
+    "site_id": "Star.Maa.sg",
+    "site_name": "Star.Maa.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sun.Life.sg",
+    "feed": "",
+    "site_id": "Sun.Life.sg",
+    "site_name": "Sun.Life.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sun.Music.sg",
+    "feed": "",
+    "site_id": "Sun.Music.sg",
+    "site_name": "Sun.Music.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sun.News.sg",
+    "feed": "",
+    "site_id": "Sun.News.sg",
+    "site_name": "Sun.News.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sun.TV.sg",
+    "feed": "",
+    "site_id": "Sun.TV.sg",
+    "site_name": "Sun.TV.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "TVBS.Asia.sg",
+    "feed": "",
+    "site_id": "TVBS.Asia.sg",
+    "site_name": "TVBS.Asia.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "TVBS.News.sg",
+    "feed": "",
+    "site_id": "TVBS.News.sg",
+    "site_name": "TVBS.News.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Vijay.sg",
+    "feed": "",
+    "site_id": "Vijay.sg",
+    "site_name": "Vijay.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "ZEE.TV.sg",
+    "feed": "",
+    "site_id": "ZEE.TV.sg",
+    "site_name": "ZEE.TV.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.Tamil.sg",
+    "feed": "",
+    "site_id": "Zee.Tamil.sg",
+    "site_name": "Zee.Tamil.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.Thirai.sg",
+    "feed": "",
+    "site_id": "Zee.Thirai.sg",
+    "site_name": "Zee.Thirai.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zoom.TV.sg",
+    "feed": "",
+    "site_id": "Zoom.TV.sg",
+    "site_name": "Zoom.TV.sg"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Aastha.uk",
+    "feed": "",
+    "site_id": "Aastha.uk",
+    "site_name": "Aastha.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "B4U.Movies.uk",
+    "feed": "",
+    "site_id": "B4U.Movies.uk",
+    "site_name": "B4U.Movies.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "B4U.Music.uk",
+    "feed": "",
+    "site_id": "B4U.Music.uk",
+    "site_name": "B4U.Music.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "COLORS.HD.uk",
+    "feed": "",
+    "site_id": "COLORS.HD.uk",
+    "site_name": "COLORS.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "ColorsCineplex.uk",
+    "feed": "",
+    "site_id": "ColorsCineplex.uk",
+    "site_name": "ColorsCineplex.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "ColorsGujarati.uk",
+    "feed": "",
+    "site_id": "ColorsGujarati.uk",
+    "site_name": "ColorsGujarati.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "ColorsRishtey.uk",
+    "feed": "",
+    "site_id": "ColorsRishtey.uk",
+    "site_name": "ColorsRishtey.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SONY.MAX.2.uk",
+    "feed": "",
+    "site_id": "SONY.MAX.2.uk",
+    "site_name": "SONY.MAX.2.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SONY.MAX.HD.uk",
+    "feed": "",
+    "site_id": "SONY.MAX.HD.uk",
+    "site_name": "SONY.MAX.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SONY.SAB.uk",
+    "feed": "",
+    "site_id": "SONY.SAB.uk",
+    "site_name": "SONY.SAB.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "SONY.TV.HD.uk",
+    "feed": "",
+    "site_id": "SONY.TV.HD.uk",
+    "site_name": "SONY.TV.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sanskar.uk",
+    "feed": "",
+    "site_id": "Sanskar.uk",
+    "site_name": "Sanskar.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Travelxp.uk",
+    "feed": "",
+    "site_id": "Travelxp.uk",
+    "site_name": "Travelxp.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "UTV.uk",
+    "feed": "",
+    "site_id": "UTV.uk",
+    "site_name": "UTV.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Utsav.Bharat.uk",
+    "feed": "",
+    "site_id": "Utsav.Bharat.uk",
+    "site_name": "Utsav.Bharat.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Utsav.GOLD.uk",
+    "feed": "",
+    "site_id": "Utsav.GOLD.uk",
+    "site_name": "Utsav.GOLD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Utsav.Gold.HD.uk",
+    "feed": "",
+    "site_id": "Utsav.Gold.HD.uk",
+    "site_name": "Utsav.Gold.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Utsav.Plus.HD.uk",
+    "feed": "",
+    "site_id": "Utsav.Plus.HD.uk",
+    "site_name": "Utsav.Plus.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "WildEarth.uk",
+    "feed": "",
+    "site_id": "WildEarth.uk",
+    "site_name": "WildEarth.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.Cinema.uk",
+    "feed": "",
+    "site_id": "Zee.Cinema.uk",
+    "site_name": "Zee.Cinema.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.TV.HD.uk",
+    "feed": "",
+    "site_id": "Zee.TV.HD.uk",
+    "site_name": "Zee.TV.HD.uk"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Sony.KAL.us2",
+    "feed": "",
+    "site_id": "Sony.KAL.us2",
+    "site_name": "Sony.KAL.us2"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "Zee.TV.us2",
+    "feed": "",
+    "site_id": "Zee.TV.us2",
+    "site_name": "Zee.TV.us2"
+  },
+  {
+    "site": "epgshare01.online",
+    "lang": "en",
+    "channel": "and.TV.us2",
+    "feed": "",
+    "site_id": "and.TV.us2",
+    "site_name": "and.TV.us2"
+  }
+]
