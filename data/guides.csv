@@ -1,1 +1,116 @@
-channel,feed,site,site_id,site_name,lang
+site,lang,channel,feed,site_id,site_name
+tvgenie.in,en,RishteyCineplex.in,,rishtey-cineplex,Rishtey Cineplex
+tvgenie.in,en,SonyMax.in,,sony-max,Sony Max
+tvgenie.in,en,SonyMax2.in,,sony-max-2,Sony Max 2
+tvgenie.in,en,ZeeCinema.in,,zee-cinema,Zee Cinema
+tvgenie.in,en,ZeeBollywood.in,,zee-bollywood,Zee Bollywood
+tvgenie.in,en,ZeeAnmolCinema.in,,zee-anmol-cinema,Zee Anmol Cinema
+tvgenie.in,en,StarGold.in,,star-gold,Star Gold
+tvgenie.in,en,StarGold2.in,,star-gold-2,Star Gold 2
+tvgenie.in,en,StarPlus.in,,star-plus,Star Plus
+tvgenie.in,en,ZeeTV.in,,zee-tv,Zee TV
+tvgenie.in,en,Colors.in,,colors,Colors TV
+tvgenie.in,en,SonySAB.in,,sony-sab,Sony SAB
+tvgenie.in,en,MTVHD.in,,mtv-hd,MTV HD
+tvgenie.in,en,CartoonNetwork.in,,cartoon-network,Cartoon Network
+tvgenie.in,en,Pogo.in,,pogo,Pogo
+tvgenie.in,en,Hungama.in,,hungama,Hungama
+intvschedule.com,en,AndPictures.in,,and-pictures,And Pictures
+intvschedule.com,en,AndFlixHD.in,,and-flix-hd,And Flix HD
+intvschedule.com,en,AndTV.in,,and-tv,And TV
+intvschedule.com,en,10TV.in,,10tv,10TV
+intvschedule.com,en,4TVNews.in,,4tv-news,4TV News
+intvschedule.com,en,9XJhakaas.in,,9x-jhakaas,9X Jhakaas
+intvschedule.com,en,9XTashan.in,,9x-tashan,9X Tashan
+intvschedule.com,en,9XM.in,,9xm,9XM
+intvschedule.com,en,Aadinath.in,,aadinath,Aadinath
+intvschedule.com,en,AajKiKhabar.in,,aaj-ki-khabar,Aaj Ki Khabar
+intvschedule.com,en,AajTakHD.in,,aaj-tak,Aaj Tak HD
+intvschedule.com,en,AajTak.in,,aaj-tak,Aaj Tak
+intvschedule.com,en,AakashAath.in,,aakash-aath,Aakash Aath
+intvschedule.com,en,AasthaBhajan.in,,aastha-bhajan,Aastha Bhajan
+intvschedule.com,en,AasthaGujarati.in,,aastha-gujarati,Aastha Gujarati
+intvschedule.com,en,AasthaKannada.in,,aastha-kannada,Aastha Kannada
+intvschedule.com,en,AasthaTelugu.in,,aastha-telugu,Aastha Telugu
+intvschedule.com,en,AasthaTVHD.in,,aastha,Aastha TV HD
+intvschedule.com,en,AasthaTV.in,,aastha,Aastha TV
+intvschedule.com,en,ABCAustralia.in,,abc-australia,ABC Australia
+intvschedule.com,en,ABNAndhraJyothy.in,,abn-andhra-jyothy,ABN Andhra Jyothy
+intvschedule.com,en,ABPAnanda.in,,abp-ananda,ABP Ananda
+intvschedule.com,en,ABPAsmita.in,,abp-asmita,ABP Asmita
+intvschedule.com,en,ABPMajha.in,,abp-majha,ABP Majha
+intvschedule.com,en,ABPNews.in,,abp-news,ABP News
+intvschedule.com,en,AdithyaTV.in,,adithya-tv,Adithya TV
+intvschedule.com,en,AlJazeeraEnglish.in,,al-jazeera-english,Al Jazeera English
+intvschedule.com,en,Alankar.in,,alankar,Alankar
+intvschedule.com,en,AllTimeMovies.in,,all-time-movies,All Time Movies
+intvschedule.com,en,AmritaTV.in,,amrita-tv,Amrita TV
+intvschedule.com,en,AssamTalks.in,,assam-talks,Assam Talks
+intvschedule.com,en,DY365.in,,dy365,DY365
+intvschedule.com,en,GoodNewsToday.in,,good-news,Good News Today
+intvschedule.com,en,IndiaToday.in,,india-today,India Today
+intvschedule.com,en,JonackTV.in,,intvschedule.com,Jonack TV
+epgshare01.online,en,COLORS.hk,,COLORS.hk,COLORS.hk
+epgshare01.online,en,STAR.PLUS.hk,,STAR.PLUS.hk,STAR.PLUS.hk
+epgshare01.online,en,Sony.MAX.hk,,Sony.MAX.hk,Sony.MAX.hk
+epgshare01.online,en,Sony.SAB.hk,,Sony.SAB.hk,Sony.SAB.hk
+epgshare01.online,en,Sony.TV.(India).hk,,Sony.TV.(India).hk,Sony.TV.(India).hk
+epgshare01.online,en,Star.Bharat.hk,,Star.Bharat.hk,Star.Bharat.hk
+epgshare01.online,en,Star.Gold.hk,,Star.Gold.hk,Star.Gold.hk
+epgshare01.online,en,Zee.Cinema.International.hk,,Zee.Cinema.International.hk,Zee.Cinema.International.hk
+epgshare01.online,en,Zee.TV.hk,,Zee.TV.hk,Zee.TV.hk
+epgshare01.online,en,22Scope.News.in,,22Scope.News.in,22Scope.News.in
+epgshare01.online,en,And.Pictures.Tv.Channel.Today.in2,,And.Pictures.Tv.Channel.Today.in2,And.Pictures.Tv.Channel.Today.in2
+epgshare01.online,en,10.TV.in,,10.TV.in,10.TV.in
+epgshare01.online,en,24.GHANTA.in,,24.GHANTA.in,24.GHANTA.in
+epgshare01.online,en,7S.MUSIC.in,,7S.MUSIC.in,7S.MUSIC.in
+epgshare01.online,en,9X.JHAKAAS.in,,9X.JHAKAAS.in,9X.JHAKAAS.in
+epgshare01.online,en,9X.Jalwa.in,,9X.Jalwa.in,9X.Jalwa.in
+epgshare01.online,en,9X.TASHAN.in,,9X.TASHAN.in,9X.TASHAN.in
+epgshare01.online,en,9XM.in,,9XM.in,9XM.in
+epgshare01.online,en,Colors.Tamil.HD.sg,,Colors.Tamil.HD.sg,Colors.Tamil.HD.sg
+epgshare01.online,en,Colors.sg,,Colors.sg,Colors.sg
+epgshare01.online,en,MTV.India.sg,,MTV.India.sg,MTV.India.sg
+epgshare01.online,en,SAB.TV.sg,,SAB.TV.sg,SAB.TV.sg
+epgshare01.online,en,SET.(HINDI).sg,,SET.(HINDI).sg,SET.(HINDI).sg
+epgshare01.online,en,SONY.MAX.sg,,SONY.MAX.sg,SONY.MAX.sg
+epgshare01.online,en,STAR.Gold.sg,,STAR.Gold.sg,STAR.Gold.sg
+epgshare01.online,en,STAR.Plus.sg,,STAR.Plus.sg,STAR.Plus.sg
+epgshare01.online,en,Sony.YAY!.sg,,Sony.YAY!.sg,Sony.YAY!.sg
+epgshare01.online,en,Star.Bharat.sg,,Star.Bharat.sg,Star.Bharat.sg
+epgshare01.online,en,Star.Maa.sg,,Star.Maa.sg,Star.Maa.sg
+epgshare01.online,en,Sun.Life.sg,,Sun.Life.sg,Sun.Life.sg
+epgshare01.online,en,Sun.Music.sg,,Sun.Music.sg,Sun.Music.sg
+epgshare01.online,en,Sun.News.sg,,Sun.News.sg,Sun.News.sg
+epgshare01.online,en,Sun.TV.sg,,Sun.TV.sg,Sun.TV.sg
+epgshare01.online,en,TVBS.Asia.sg,,TVBS.Asia.sg,TVBS.Asia.sg
+epgshare01.online,en,TVBS.News.sg,,TVBS.News.sg,TVBS.News.sg
+epgshare01.online,en,Vijay.sg,,Vijay.sg,Vijay.sg
+epgshare01.online,en,ZEE.TV.sg,,ZEE.TV.sg,ZEE.TV.sg
+epgshare01.online,en,Zee.Tamil.sg,,Zee.Tamil.sg,Zee.Tamil.sg
+epgshare01.online,en,Zee.Thirai.sg,,Zee.Thirai.sg,Zee.Thirai.sg
+epgshare01.online,en,Zoom.TV.sg,,Zoom.TV.sg,Zoom.TV.sg
+epgshare01.online,en,Aastha.uk,,Aastha.uk,Aastha.uk
+epgshare01.online,en,B4U.Movies.uk,,B4U.Movies.uk,B4U.Movies.uk
+epgshare01.online,en,B4U.Music.uk,,B4U.Music.uk,B4U.Music.uk
+epgshare01.online,en,COLORS.HD.uk,,COLORS.HD.uk,COLORS.HD.uk
+epgshare01.online,en,ColorsCineplex.uk,,ColorsCineplex.uk,ColorsCineplex.uk
+epgshare01.online,en,ColorsGujarati.uk,,ColorsGujarati.uk,ColorsGujarati.uk
+epgshare01.online,en,ColorsRishtey.uk,,ColorsRishtey.uk,ColorsRishtey.uk
+epgshare01.online,en,SONY.MAX.2.uk,,SONY.MAX.2.uk,SONY.MAX.2.uk
+epgshare01.online,en,SONY.MAX.HD.uk,,SONY.MAX.HD.uk,SONY.MAX.HD.uk
+epgshare01.online,en,SONY.SAB.uk,,SONY.SAB.uk,SONY.SAB.uk
+epgshare01.online,en,SONY.TV.HD.uk,,SONY.TV.HD.uk,SONY.TV.HD.uk
+epgshare01.online,en,Sanskar.uk,,Sanskar.uk,Sanskar.uk
+epgshare01.online,en,Travelxp.uk,,Travelxp.uk,Travelxp.uk
+epgshare01.online,en,UTV.uk,,UTV.uk,UTV.uk
+epgshare01.online,en,Utsav.Bharat.uk,,Utsav.Bharat.uk,Utsav.Bharat.uk
+epgshare01.online,en,Utsav.GOLD.uk,,Utsav.GOLD.uk,Utsav.GOLD.uk
+epgshare01.online,en,Utsav.Gold.HD.uk,,Utsav.Gold.HD.uk,Utsav.Gold.HD.uk
+epgshare01.online,en,Utsav.Plus.HD.uk,,Utsav.Plus.HD.uk,Utsav.Plus.HD.uk
+epgshare01.online,en,WildEarth.uk,,WildEarth.uk,WildEarth.uk
+epgshare01.online,en,Zee.Cinema.uk,,Zee.Cinema.uk,Zee.Cinema.uk
+epgshare01.online,en,Zee.TV.HD.uk,,Zee.TV.HD.uk,Zee.TV.HD.uk
+epgshare01.online,en,Sony.KAL.us2,,Sony.KAL.us2,Sony.KAL.us2
+epgshare01.online,en,Zee.TV.us2,,Zee.TV.us2,Zee.TV.us2
+epgshare01.online,en,and.TV.us2,,and.TV.us2,and.TV.us2
