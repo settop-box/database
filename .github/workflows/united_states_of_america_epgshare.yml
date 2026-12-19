@@ -1,4 +1,4 @@
-name: Update USA EPG
+name: Update United States Of America EPG
 
 on:
   schedule:
@@ -17,9 +17,9 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests
-      - run: python usa.py
+      - run: python united_states_of_america_epgshare.py
       - run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add usa/epg.xml usa/epg.xml.gz
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update USA EPG" && git push)
+          git add united-states-of-america/epg.xml united-states-of-america/epg.xml.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update United States Of America EPG" && git push)
