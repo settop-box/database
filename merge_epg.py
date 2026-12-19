@@ -3,6 +3,8 @@ import gzip
 import os
 
 SOURCE_FILES = [
+    "epgshere01/epg.xml",
+    "epgshere01/epg.xml.gz",
     "hong-kong/epg.xml",
     "hong-kong/epg.xml.gz",
     "india/epg.xml",
