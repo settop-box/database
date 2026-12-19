@@ -47,7 +47,9 @@ CHANNELS = [
 def safe_xml(text):
     return html.escape(str(text), quote=True)
 
-headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
 ist = timezone(timedelta(hours=5, minutes=30))
 default_date = datetime.now(ist).date()
 channel_tags = []
@@ -103,16 +105,16 @@ for ch in CHANNELS:
 
 os.makedirs("india", exist_ok=True)
 final_xml = "\n".join(
-    ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="INTVScheduleEPG">']
+    ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="IndiaTVIN">']
     + channel_tags
     + programme_tags
     + ['</tv>']
 )
 
-with open("india/intv.xml", "w", encoding="utf-8") as f:
+with open("india/tvin.xml", "w", encoding="utf-8") as f:
     f.write(final_xml)
 
-with gzip.open("india/intv.xml.gz", "wb") as f_gz:
+with gzip.open("india/tvin.xml.gz", "wb") as f_gz:
     f_gz.write(final_xml.encode("utf-8"))
 
-print("Successfully saved india/intv.xml and india/intv.xml.gz!")
+print("Successfully saved india/tvin.xml and india/tvin.xml.gz!")
